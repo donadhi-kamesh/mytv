@@ -1,10 +1,82 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="301361" tvg-logo="https://img.media.jio.com/imagespublic/77/64/301361_1680015056295_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Bhakti TV
+https://sxcce.dpdns.org/jtv/301361.m3u8
+#EXTINF:-1 tvg-logo="https://sxcce.dpdns.org/logo/2b275d6c36140f98.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F80%2FCartoon_Network_2010_logo.svg%2F960px-Cartoon_Network_2010_logo.svg.png&f=https%3A%2F%2Flo1.in%2Find%2Fcrtnet.png" tvg-language="Telugu" group-title="Telugu",Cartoon Network HD Telugu
+https://sxcce.dpdns.org/live/150687.m3u8
+#EXTINF:-1 tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Discovery%20Kids.png" tvg-language="Telugu" group-title="Telugu",Discovery Kids HD Telugu
+https://sxcce.dpdns.org/live/150679.m3u8
+#EXTINF:-1 tvg-id="301694" tvg-logo="https://img.media.jio.com/tvpimages/77/40/301694_1753177925553_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",ETV Cinema
+https://sxcce.dpdns.org/jtv/301694.m3u8
+#EXTINF:-1 tvg-id="301703" tvg-logo="https://img.media.jio.com/tvpimages/51/63/301703_1753177813592_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",ETV Cinema HD
+https://sxcce.dpdns.org/jtv/301703.m3u8
+#EXTINF:-1 tvg-id="301701" tvg-logo="https://img.media.jio.com/tvpimages/32/32/301701_1753177988226_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",ETV HD
+https://sxcce.dpdns.org/jtv/301701.m3u8
+#EXTINF:-1 tvg-id="301696" tvg-logo="https://img.media.jio.com/tvpimages/60/82/301696_1753178033326_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",ETV Life
+https://sxcce.dpdns.org/jtv/301696.m3u8
+#EXTINF:-1 tvg-id="301695" tvg-logo="https://img.media.jio.com/tvpimages/47/30/301695_1787769114868_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",ETV Music
+https://sxcce.dpdns.org/jtv/301695.m3u8
+#EXTINF:-1 tvg-id="301702" tvg-logo="https://img.media.jio.com/tvpimages/73/73/301702_1753182031197_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",ETV Plus HD
+https://sxcce.dpdns.org/jtv/301702.m3u8
+#EXTINF:-1 tvg-id="301698" tvg-logo="https://img.media.jio.com/tvpimages/86/75/301698_1753182169530_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",ETV Telugu
+https://sxcce.dpdns.org/jtv/301698.m3u8
+#EXTINF:-1 tvg-logo="https://lo1.in/ind/gemncmy.png" tvg-language="Telugu" group-title="Telugu",Gemini Comedy HD
+https://sxcce.dpdns.org/live/150676.m3u8
+#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Gemini_Life.png" tvg-language="Telugu" group-title="Telugu",Gemini Life HD
+https://sxcce.dpdns.org/live/131992.m3u8
+#EXTINF:-1 tvg-logo="https://lo1.in/ind/gemmv.png" tvg-language="Telugu" group-title="Telugu",Gemini Movies FHD
+https://sxcce.dpdns.org/live/133483.m3u8
+#EXTINF:-1 tvg-logo="https://lo1.in/ind/flg.png" tvg-language="Telugu" group-title="Telugu",Gemini Music Telugu
+https://sxcce.dpdns.org/live/5870.m3u8
+#EXTINF:-1 tvg-logo="https://lo1.in/ind/gemi.png" tvg-language="Telugu" group-title="Telugu",Gemini TV FHD
+https://sxcce.dpdns.org/live/33504.m3u8
+#EXTINF:-1 tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Nick.png" tvg-language="Telugu" group-title="Telugu",Nick HD Telugu
+https://sxcce.dpdns.org/live/150683.m3u8
+#EXTINF:-1 tvg-logo="https://lo1.in/ind/nickj.png" tvg-language="Telugu" group-title="Telugu",Nick Junior FHD Telugu
+https://sxcce.dpdns.org/live/150684.m3u8
+#EXTINF:-1 tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Pogo.png" tvg-language="Telugu" group-title="Telugu",POGO HD Telugu
+https://sxcce.dpdns.org/live/150682.m3u8
+#EXTINF:-1 tvg-id="301739" tvg-logo="https://img.media.jio.com/tvpimages/69/98/301739_1758886925512_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Sony Sports Ten 4 Telugu
+https://sxcce.dpdns.org/jtv/301739.m3u8
+#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s159100_ld_h15_aa.png?lock=720x540" tvg-language="Telugu" group-title="Telugu",Sony Yay Telugu
+https://sxcce.dpdns.org/live/5866.m3u8
+#EXTINF:-1 tvg-id="302001" tvg-logo="https://img.media.jio.com/tvpimages/92/8/302001_1753187715915_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Star Maa Gold
+https://sxcce.dpdns.org/jtv/302001.m3u8
+#EXTINF:-1 tvg-id="301986" tvg-logo="https://img.media.jio.com/tvpimages/61/7/301986_1749652712205_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Star Maa HD
+https://sxcce.dpdns.org/jtv/301986.m3u8
+#EXTINF:-1 tvg-id="301978" tvg-logo="https://img.media.jio.com/tvpimages/84/38/301978_1749652834239_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Star Maa Movies HD
+https://sxcce.dpdns.org/jtv/301978.m3u8
+#EXTINF:-1 tvg-id="301996" tvg-logo="https://img.media.jio.com/tvpimages/80/40/301996_1753183284182_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Star Maa Music
+https://sxcce.dpdns.org/jtv/301996.m3u8
+#EXTINF:-1 tvg-id="302123" tvg-logo="https://img.media.jio.com/tvpimages/19/57/302123_1753189676336_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Star Sports 1 Telugu HD
+https://sxcce.dpdns.org/jtv/302123.m3u8
+#EXTINF:-1 tvg-id="302121" tvg-logo="https://img.media.jio.com/tvpimages/84/67/302121_1753185948642_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Star Sports 2 Telugu HD
+https://sxcce.dpdns.org/jtv/302121.m3u8
+#EXTINF:-1 tvg-id="304099" tvg-logo="https://img.media.jio.com/tvpimages/41/55/304099_1768467978244_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Zee Cinemalu HD
+https://sxcce.dpdns.org/jtv/304099.m3u8
+#EXTINF:-1 tvg-id="304102" tvg-logo="https://img.media.jio.com/tvpimages/69/97/304102_1768463477407_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Zee Telugu HD
+https://sxcce.dpdns.org/jtv/304102.m3u8
+#EXTINF:-1 tvg-id="300086" tvg-logo="https://img.media.jio.com/imagespublic/70/85/ABNAndhraJyothi_1574669880407_tv.jpg" tvg-language="Telugu" group-title="Telugu",ABN Andhra Jyothy
+https://sxcce.dpdns.org/jtv/300086.m3u8
+#EXTINF:-1 tvg-id="301518" tvg-logo="https://img.media.jio.com/tvpimages/28/50/301518_1794817971005_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Big TV
+https://sxcce.dpdns.org/jtv/301518.m3u8
+#EXTINF:-1 tvg-id="301697" tvg-logo="https://img.media.jio.com/tvpimages/84/81/301697_1753177773674_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",ETV Andhra Pradesh
+https://sxcce.dpdns.org/jtv/301697.m3u8
+#EXTINF:-1 tvg-id="301699" tvg-logo="https://img.media.jio.com/tvpimages/11/27/301699_1753182132097_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",ETV Telangana
+https://sxcce.dpdns.org/jtv/301699.m3u8
+#EXTINF:-1 tvg-id="300077" tvg-logo="https://img.media.jio.com/imagespublic/10/0/NTV_1574694185281_tv.jpg" tvg-language="Telugu" group-title="Telugu",NTV Telugu
+https://sxcce.dpdns.org/jtv/300077.m3u8
+#EXTINF:-1 tvg-id="300066" tvg-logo="https://img.media.jio.com/imagespublic/36/23/300066_1711448894236_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Sakshi tv
+https://sxcce.dpdns.org/jtv/300066.m3u8
+#EXTINF:-1 tvg-id="300458" tvg-logo="https://img.media.jio.com/imagespublic/51/91/TV5News_1596203334663_tv.jpg" tvg-language="Telugu" group-title="Telugu",TV5 News
+https://sxcce.dpdns.org/jtv/300458.m3u8
+#EXTINF:-1 tvg-id="301138" tvg-logo="https://img.media.jio.com/tvpimages/86/54/301138_1776074880964_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",TV9 Telugu
+https://sxcce.dpdns.org/jtv/301138.m3u8
+#EXTINF:-1 tvg-id="301705" tvg-logo="https://img.media.jio.com/tvpimages/5/33/301705_1793258046808_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Zee Telugu News
+https://sxcce.dpdns.org/jtv/301705.m3u8
 #EXTINF:-1 tvg-id="304278" tvg-logo="https://img.media.jio.com/tvpimages/27/69/304278_1792137021971_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",7S Music
 https://sxcce.dpdns.org/jtv/304278.m3u8
 #EXTINF:-1 tvg-id="304040" tvg-logo="https://img.media.jio.com/tvpimages/83/86/304040_1760343288107_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Aaryaa TV
 https://sxcce.dpdns.org/jtv/304040.m3u8
-#EXTINF:-1 tvg-id="304290" tvg-logo="https://img.media.jio.com/tvpimages/52/66/304290_1794986078089_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",ABP Nadu
-https://sxcce.dpdns.org/jtv/304290.m3u8
 #EXTINF:-1 tvg-logo="https://lo1.in/ind/flg.png" tvg-language="Tamil" group-title="Tamil",Adithya TV Tamil
 https://sxcce.dpdns.org/live/5859.m3u8
 #EXTINF:-1 tvg-id="301933" tvg-logo="https://img.media.jio.com/tvpimages/63/2/301933_1739338585966_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Angel TV
@@ -53,28 +125,18 @@ https://sxcce.dpdns.org/live/89814.m3u8
 https://sxcce.dpdns.org/jtv/301890.m3u8
 #EXTINF:-1 tvg-id="301889" tvg-logo="https://img.media.jio.com/tvpimages/95/92/301889_1732644802457_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Jaya Max
 https://sxcce.dpdns.org/jtv/301889.m3u8
-#EXTINF:-1 tvg-id="301888" tvg-logo="https://img.media.jio.com/tvpimages/2/59/301888_1732644604478_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Jaya Plus
-https://sxcce.dpdns.org/jtv/301888.m3u8
 #EXTINF:-1 tvg-id="301887" tvg-logo="https://img.media.jio.com/tvpimages/74/78/301887_1732644338482_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Jaya TV HD
 https://sxcce.dpdns.org/jtv/301887.m3u8
 #EXTINF:-1 tvg-id="301488" tvg-logo="https://img.media.jio.com/tvpimages/59/53/301488_1754936688181_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Jothi TV
 https://sxcce.dpdns.org/jtv/301488.m3u8
-#EXTINF:-1 tvg-id="300181" tvg-logo="https://img.media.jio.com/imagespublic/44/47/KalaignarSeithigal_1574668080456_tv.jpg" tvg-language="Tamil" group-title="Tamil",Kalaignar Seithigal
-https://sxcce.dpdns.org/jtv/300181.m3u8
 #EXTINF:-1 tvg-id="300180" tvg-logo="https://img.media.jio.com/imagespublic/92/50/KalaignarTV_1574668115294_tv.jpg" tvg-language="Tamil" group-title="Tamil",Kalaignar TV
 https://sxcce.dpdns.org/jtv/300180.m3u8
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002Z1SVS.png?lock=720x540" tvg-language="Tamil" group-title="Tamil",KTV FHD
 https://sxcce.dpdns.org/live/89808.m3u8
-#EXTINF:-1 tvg-id="301367" tvg-logo="https://img.media.jio.com/imagespublic/79/60/301367_1680015872748_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",M Nadu
-https://sxcce.dpdns.org/jtv/301367.m3u8
 #EXTINF:-1 tvg-id="301018" tvg-logo="https://img.media.jio.com/imagespublic/82/41/301018_1616754718302_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Madha TV
 https://sxcce.dpdns.org/jtv/301018.m3u8
-#EXTINF:-1 tvg-id="301724" tvg-logo="https://img.media.jio.com/imagespublic/94/69/301724_1717607370466_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Madhimugam TV
-https://sxcce.dpdns.org/jtv/301724.m3u8
 #EXTINF:-1 tvg-id="300102" tvg-logo="https://img.media.jio.com/imagespublic/83/31/MakkalTV_1574693726914_tv.jpg" tvg-language="Tamil" group-title="Tamil",Makkal TV
 https://sxcce.dpdns.org/jtv/300102.m3u8
-#EXTINF:-1 tvg-id="300148" tvg-logo="https://img.media.jio.com/imagespublic/48/28/MalaiMurasu_1574668315897_tv.jpg" tvg-language="Tamil" group-title="Tamil",Malaimurasu Seithigal
-https://sxcce.dpdns.org/jtv/300148.m3u8
 #EXTINF:-1 tvg-id="301693" tvg-logo="https://img.media.jio.com/imagespublic/5/69/301693_1714400288762_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",MK Six
 https://sxcce.dpdns.org/jtv/301693.m3u8
 #EXTINF:-1 tvg-id="301464" tvg-logo="https://img.media.jio.com/imagespublic/81/79/301464_1687542677432_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Moon TV
@@ -85,14 +147,6 @@ https://sxcce.dpdns.org/jtv/300052.m3u8
 https://sxcce.dpdns.org/live/132248.m3u8
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143571_ld_h15_aa.png?lock=720x540" tvg-language="Tamil" group-title="Tamil",NAT Geo Wild FHD Tamil
 https://sxcce.dpdns.org/live/132249.m3u8
-#EXTINF:-1 tvg-id="300091" tvg-logo="https://img.media.jio.com/tvpimages/41/37/300091_1754938065512_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",News7 Tamil
-https://sxcce.dpdns.org/jtv/300091.m3u8
-#EXTINF:-1 tvg-id="300279" tvg-logo="https://img.media.jio.com/tvpimages/47/4/300279_1776973425528_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",News18 Tamil Nadu
-https://sxcce.dpdns.org/jtv/300279.m3u8
-#EXTINF:-1 tvg-id="300507" tvg-logo="https://img.media.jio.com/imagespublic/40/61/NewsJ_1598533924312_tv.jpg" tvg-language="Tamil" group-title="Tamil",News J
-https://sxcce.dpdns.org/jtv/300507.m3u8
-#EXTINF:-1 tvg-id="301474" tvg-logo="https://img.media.jio.com/imagespublic/33/85/301474_1688124596542_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",News Tamil 24x7
-https://sxcce.dpdns.org/jtv/301474.m3u8
 #EXTINF:-1 tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Nick.png" tvg-language="Tamil" group-title="Tamil",Nick HD Tamil
 https://sxcce.dpdns.org/live/132246.m3u8
 #EXTINF:-1 tvg-logo="https://lo1.in/ind/nickj.png" tvg-language="Tamil" group-title="Tamil",Nick Junior FHD Tamil
@@ -107,20 +161,14 @@ https://sxcce.dpdns.org/jtv/302059.m3u8
 https://sxcce.dpdns.org/jtv/301223.m3u8
 #EXTINF:-1 tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Pogo.png" tvg-language="Tamil" group-title="Tamil",POGO HD Tamil
 https://sxcce.dpdns.org/live/132245.m3u8
-#EXTINF:-1 tvg-id="300070" tvg-logo="https://img.media.jio.com/imagespublic/56/95/PolimerNews_1574670851302_tv.jpg" tvg-language="Tamil" group-title="Tamil",Polimer News
-https://sxcce.dpdns.org/jtv/300070.m3u8
 #EXTINF:-1 tvg-id="300100" tvg-logo="https://img.media.jio.com/imagespublic/44/73/PolimerTV_1574694249522_tv.jpg" tvg-language="Tamil" group-title="Tamil",Polimer TV
 https://sxcce.dpdns.org/jtv/300100.m3u8
-#EXTINF:-1 tvg-id="300092" tvg-logo="https://img.media.jio.com/imagespublic/4/45/PuthiyaThalimurai_1574695054999_tv.jpg" tvg-language="Tamil" group-title="Tamil",Puthiya Thalaimurai
-https://sxcce.dpdns.org/jtv/300092.m3u8
 #EXTINF:-1 tvg-id="301178" tvg-logo="https://img.media.jio.com/imagespublic/67/31/301178_1644235512094_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Puthu Yugam
 https://sxcce.dpdns.org/jtv/301178.m3u8
 #EXTINF:-1 tvg-id="301189" tvg-logo="https://img.media.jio.com/imagespublic/11/19/301189_1645624547038_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Raj Digital Plus
 https://sxcce.dpdns.org/jtv/301189.m3u8
 #EXTINF:-1 tvg-id="301191" tvg-logo="https://img.media.jio.com/imagespublic/39/94/301191_1645624908108_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Raj Musix
 https://sxcce.dpdns.org/jtv/301191.m3u8
-#EXTINF:-1 tvg-id="301192" tvg-logo="https://img.media.jio.com/imagespublic/57/91/301192_1645625074879_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Raj News 24x7
-https://sxcce.dpdns.org/jtv/301192.m3u8
 #EXTINF:-1 tvg-id="301190" tvg-logo="https://img.media.jio.com/imagespublic/72/8/301190_1645624698416_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Raj TV
 https://sxcce.dpdns.org/jtv/301190.m3u8
 #EXTINF:-1 tvg-id="304054" tvg-logo="https://img.media.jio.com/tvpimages/81/68/304054_1764314994047_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Roja Movies
@@ -137,8 +185,6 @@ https://sxcce.dpdns.org/live/1455340.m3u8
 https://sxcce.dpdns.org/jtv/304017.m3u8
 #EXTINF:-1 tvg-id="302706" tvg-logo="https://img.media.jio.com/tvpimages/94/97/302706_1756192990017_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Sana TV
 https://sxcce.dpdns.org/jtv/302706.m3u8
-#EXTINF:-1 tvg-id="300089" tvg-logo="https://img.media.jio.com/imagespublic/36/41/SathiyamTV_1574671354916_tv.jpg" tvg-language="Tamil" group-title="Tamil",Sathiyam TV
-https://sxcce.dpdns.org/jtv/300089.m3u8
 #EXTINF:-1 tvg-logo="https://lo1.in/ind/siripol.png" tvg-language="Tamil" group-title="Tamil",Sirippoli SD
 https://sxcce.dpdns.org/live/197137.m3u8
 #EXTINF:-1 tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Sonic%20Nickelodeon.png" tvg-language="Tamil" group-title="Tamil",Sonic HD Tamil
@@ -173,8 +219,6 @@ https://sxcce.dpdns.org/live/33624.m3u8
 https://sxcce.dpdns.org/live/89810.m3u8
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002Z0DG5.png?lock=720x540" tvg-language="Tamil" group-title="Tamil",Sun TV FHD
 https://sxcce.dpdns.org/live/89811.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjOoFzn8tR3uFWEdS7P6j2Za778IIguy2IRW30iWq2N0qjLoWfaFGug6n6AVXsW3PDu4s&usqp=CAU" tvg-language="Tamil" group-title="Tamil",Sun TV News HD
-https://sxcce.dpdns.org/live/149915.m3u8
 #EXTINF:-1 tvg-id="304039" tvg-logo="https://img.media.jio.com/tvpimages/3/60/304039_1760343226856_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Suriya TV
 https://sxcce.dpdns.org/jtv/304039.m3u8
 #EXTINF:-1 tvg-id="301357" tvg-logo="https://img.media.jio.com/imagespublic/37/13/301357_1679823489879_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",SVBC3
@@ -183,14 +227,8 @@ https://sxcce.dpdns.org/jtv/301357.m3u8
 https://sxcce.dpdns.org/jtv/301358.m3u8
 #EXTINF:-1 tvg-id="301473" tvg-logo="https://img.media.jio.com/imagespublic/3/50/301473_1687780582604_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",SVBC 2
 https://sxcce.dpdns.org/jtv/301473.m3u8
-#EXTINF:-1 tvg-id="301719" tvg-logo="https://img.media.jio.com/imagespublic/31/67/301719_1717061594995_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Tamil Janam
-https://sxcce.dpdns.org/jtv/301719.m3u8
 #EXTINF:-1 tvg-id="301895" tvg-logo="https://img.media.jio.com/tvpimages/88/75/301895_1732843970726_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Tamil Naaptol
 https://sxcce.dpdns.org/jtv/301895.m3u8
-#EXTINF:-1 tvg-id="301636" tvg-logo="https://img.media.jio.com/tvpimages/30/33/301636_1754938766058_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Tamilan Television
-https://sxcce.dpdns.org/jtv/301636.m3u8
-#EXTINF:-1 tvg-id="300151" tvg-logo="https://img.media.jio.com/tvpimages/72/24/300151_1733311025163_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Thanthi TV
-https://sxcce.dpdns.org/jtv/300151.m3u8
 #EXTINF:-1 tvg-id="301742" tvg-logo="https://img.media.jio.com/imagespublic/46/65/301742_1725963061251_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Thanti One
 https://sxcce.dpdns.org/jtv/301742.m3u8
 #EXTINF:-1 tvg-id="301141" tvg-logo="https://img.media.jio.com/imagespublic/35/90/301141_1648464496542_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",TravelXP Tamil
@@ -207,8 +245,6 @@ https://sxcce.dpdns.org/jtv/301394.m3u8
 https://sxcce.dpdns.org/live/504507.m3u8
 #EXTINF:-1 tvg-id="300114" tvg-logo="https://img.media.jio.com/imagespublic/62/14/VasanthTV_1574695444198_tv.jpg" tvg-language="Tamil" group-title="Tamil",Vasanth TV
 https://sxcce.dpdns.org/jtv/300114.m3u8
-#EXTINF:-1 tvg-id="301654" tvg-logo="https://img.media.jio.com/tvpimages/23/10/301654_1754938831454_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Velicham TV
-https://sxcce.dpdns.org/jtv/301654.m3u8
 #EXTINF:-1 tvg-id="300161" tvg-logo="https://img.media.jio.com/imagespublic/18/4/VendharTV_1574669540529_tv.jpg" tvg-language="Tamil" group-title="Tamil",Vendhar TV
 https://sxcce.dpdns.org/jtv/300161.m3u8
 #EXTINF:-1 tvg-id="301997" tvg-logo="https://img.media.jio.com/tvpimages/33/63/301997_1753204388486_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Vijay Super
@@ -219,193 +255,49 @@ https://sxcce.dpdns.org/jtv/302095.m3u8
 https://sxcce.dpdns.org/jtv/302111.m3u8
 #EXTINF:-1 tvg-id="304120" tvg-logo="https://img.media.jio.com/tvpimages/39/52/304120_1771850698194_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Village TV
 https://sxcce.dpdns.org/jtv/304120.m3u8
-#EXTINF:-1 tvg-id="301851" tvg-logo="https://img.media.jio.com/imagespublic/87/59/301851_1728406443717_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Win TV
-https://sxcce.dpdns.org/jtv/301851.m3u8
 #EXTINF:-1 tvg-id="300313" tvg-logo="https://img.media.jio.com/tvpimages/13/26/300313_1768297745232_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Zee Tamil
 https://sxcce.dpdns.org/jtv/300313.m3u8
 #EXTINF:-1 tvg-id="304101" tvg-logo="https://img.media.jio.com/tvpimages/77/62/304101_1768463227993_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Zee Tamil HD
 https://sxcce.dpdns.org/jtv/304101.m3u8
 #EXTINF:-1 tvg-id="304103" tvg-logo="https://img.media.jio.com/tvpimages/59/93/304103_1768463712650_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Zee Thirai HD
 https://sxcce.dpdns.org/jtv/304103.m3u8
-#EXTINF:-1 tvg-id="301691" tvg-logo="https://img.media.jio.com/imagespublic/95/91/301691_1714399913266_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",6 TV
-https://sxcce.dpdns.org/jtv/301691.m3u8
-#EXTINF:-1 tvg-id="300152" tvg-logo="https://img.media.jio.com/imagespublic/81/29/10TV_1574690944807_tv.jpg" tvg-language="Telugu" group-title="Telugu",10 TV
-https://sxcce.dpdns.org/jtv/300152.m3u8
-#EXTINF:-1 tvg-id="301601" tvg-logo="https://img.media.jio.com/imagespublic/42/59/301601_1705345729631_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",99 TV
-https://sxcce.dpdns.org/jtv/301601.m3u8
-#EXTINF:-1 tvg-id="301426" tvg-logo="https://img.media.jio.com/imagespublic/17/70/301426_1685009274906_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Aastha Telugu
-https://sxcce.dpdns.org/jtv/301426.m3u8
-#EXTINF:-1 tvg-id="300086" tvg-logo="https://img.media.jio.com/imagespublic/70/85/ABNAndhraJyothi_1574669880407_tv.jpg" tvg-language="Telugu" group-title="Telugu",ABN Andhra Jyothy
-https://sxcce.dpdns.org/jtv/300086.m3u8
-#EXTINF:-1 tvg-logo="https://sxcce.dpdns.org/logo/ce953576baf7997a.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F20%2F2018_Animal_Planet_logo.svg%2F960px-2018_Animal_Planet_logo.svg.png&f=https%3A%2F%2Flo1.in%2Find%2Fanimplte.png" tvg-language="Telugu" group-title="Telugu",Animal Planet FHD Telugu
-https://sxcce.dpdns.org/live/150680.m3u8
-#EXTINF:-1 tvg-id="300131" tvg-logo="https://img.media.jio.com/imagespublic/47/40/AradhanaTV_1574690982403_tv.jpg" tvg-language="Telugu" group-title="Telugu",Aradhana TV
-https://sxcce.dpdns.org/jtv/300131.m3u8
-#EXTINF:-1 tvg-id="301361" tvg-logo="https://img.media.jio.com/imagespublic/77/64/301361_1680015056295_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Bhakti TV
-https://sxcce.dpdns.org/jtv/301361.m3u8
-#EXTINF:-1 tvg-id="301518" tvg-logo="https://img.media.jio.com/tvpimages/28/50/301518_1794817971005_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Big TV
-https://sxcce.dpdns.org/jtv/301518.m3u8
-#EXTINF:-1 tvg-id="301424" tvg-logo="https://img.media.jio.com/imagespublic/3/78/301424_1685009020377_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Calvary TV
-https://sxcce.dpdns.org/jtv/301424.m3u8
-#EXTINF:-1 tvg-logo="https://sxcce.dpdns.org/logo/2b275d6c36140f98.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F80%2FCartoon_Network_2010_logo.svg%2F960px-Cartoon_Network_2010_logo.svg.png&f=https%3A%2F%2Flo1.in%2Find%2Fcrtnet.png" tvg-language="Telugu" group-title="Telugu",Cartoon Network HD Telugu
-https://sxcce.dpdns.org/live/150687.m3u8
-#EXTINF:-1 tvg-id="301398" tvg-logo="https://img.media.jio.com/imagespublic/9/24/301398_1684507240428_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",CVR Health
-https://sxcce.dpdns.org/jtv/301398.m3u8
-#EXTINF:-1 tvg-id="300137" tvg-logo="https://img.media.jio.com/imagespublic/93/74/CVRNews_1574666809140_tv.jpg" tvg-language="Telugu" group-title="Telugu",CVR News
-https://sxcce.dpdns.org/jtv/300137.m3u8
-#EXTINF:-1 tvg-id="300127" tvg-logo="https://img.media.jio.com/imagespublic/78/85/CVROMSpiritual_1574691689505_tv.jpg" tvg-language="Telugu" group-title="Telugu",CVR OM Spiritual
-https://sxcce.dpdns.org/jtv/300127.m3u8
-#EXTINF:-1 tvg-id="300101" tvg-logo="https://img.media.jio.com/imagespublic/74/19/DDSaptagiri_1574693024920_tv.jpg" tvg-language="Telugu" group-title="Telugu",DD Saptagiri
-https://sxcce.dpdns.org/jtv/300101.m3u8
-#EXTINF:-1 tvg-id="304058" tvg-logo="https://img.media.jio.com/tvpimages/11/90/304058_1764702589390_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",DD Yadagiri
-https://sxcce.dpdns.org/jtv/304058.m3u8
-#EXTINF:-1 tvg-logo="https://lo1.in/ind/distelu.png" tvg-language="Telugu" group-title="Telugu",Discovery FHD Telugu
-https://sxcce.dpdns.org/live/150677.m3u8
-#EXTINF:-1 tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Discovery%20Kids.png" tvg-language="Telugu" group-title="Telugu",Discovery Kids HD Telugu
-https://sxcce.dpdns.org/live/150679.m3u8
-#EXTINF:-1 tvg-id="301252" tvg-logo="https://img.media.jio.com/imagespublic/61/54/301252_1652172578667_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Divya Vani
-https://sxcce.dpdns.org/jtv/301252.m3u8
-#EXTINF:-1 tvg-id="301697" tvg-logo="https://img.media.jio.com/tvpimages/84/81/301697_1753177773674_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",ETV Andhra Pradesh
-https://sxcce.dpdns.org/jtv/301697.m3u8
-#EXTINF:-1 tvg-id="301694" tvg-logo="https://img.media.jio.com/tvpimages/77/40/301694_1753177925553_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",ETV Cinema
-https://sxcce.dpdns.org/jtv/301694.m3u8
-#EXTINF:-1 tvg-id="301703" tvg-logo="https://img.media.jio.com/tvpimages/51/63/301703_1753177813592_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",ETV Cinema HD
-https://sxcce.dpdns.org/jtv/301703.m3u8
-#EXTINF:-1 tvg-id="301701" tvg-logo="https://img.media.jio.com/tvpimages/32/32/301701_1753177988226_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",ETV HD
-https://sxcce.dpdns.org/jtv/301701.m3u8
-#EXTINF:-1 tvg-id="301696" tvg-logo="https://img.media.jio.com/tvpimages/60/82/301696_1753178033326_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",ETV Life
-https://sxcce.dpdns.org/jtv/301696.m3u8
-#EXTINF:-1 tvg-id="301695" tvg-logo="https://img.media.jio.com/tvpimages/47/30/301695_1787769114868_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",ETV Music
-https://sxcce.dpdns.org/jtv/301695.m3u8
-#EXTINF:-1 tvg-id="301700" tvg-logo="https://img.media.jio.com/tvpimages/3/29/301700_1753182073553_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",ETV Plus
-https://sxcce.dpdns.org/jtv/301700.m3u8
-#EXTINF:-1 tvg-id="301702" tvg-logo="https://img.media.jio.com/tvpimages/73/73/301702_1753182031197_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",ETV Plus HD
-https://sxcce.dpdns.org/jtv/301702.m3u8
-#EXTINF:-1 tvg-id="301699" tvg-logo="https://img.media.jio.com/tvpimages/11/27/301699_1753182132097_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",ETV Telangana
-https://sxcce.dpdns.org/jtv/301699.m3u8
-#EXTINF:-1 tvg-id="301698" tvg-logo="https://img.media.jio.com/tvpimages/86/75/301698_1753182169530_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",ETV Telugu
-https://sxcce.dpdns.org/jtv/301698.m3u8
-#EXTINF:-1 tvg-logo="https://lo1.in/ind/gemncmy.png" tvg-language="Telugu" group-title="Telugu",Gemini Comedy HD
-https://sxcce.dpdns.org/live/150676.m3u8
-#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Gemini_Life.png" tvg-language="Telugu" group-title="Telugu",Gemini Life HD
-https://sxcce.dpdns.org/live/131992.m3u8
-#EXTINF:-1 tvg-logo="https://lo1.in/ind/gemmv.png" tvg-language="Telugu" group-title="Telugu",Gemini Movies FHD
-https://sxcce.dpdns.org/live/133483.m3u8
-#EXTINF:-1 tvg-logo="https://lo1.in/ind/flg.png" tvg-language="Telugu" group-title="Telugu",Gemini Music Telugu
-https://sxcce.dpdns.org/live/5870.m3u8
-#EXTINF:-1 tvg-logo="https://lo1.in/ind/gemi.png" tvg-language="Telugu" group-title="Telugu",Gemini TV FHD
-https://sxcce.dpdns.org/live/33504.m3u8
-#EXTINF:-1 tvg-id="304028" tvg-logo="https://img.media.jio.com/tvpimages/60/11/304028_1759235569072_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Gospel TV
-https://sxcce.dpdns.org/jtv/304028.m3u8
-#EXTINF:-1 tvg-id="300529" tvg-logo="https://img.media.jio.com/imagespublic/3/46/HinduDharmam_1602344581177_tv.jpg" tvg-language="Telugu" group-title="Telugu",Hindu Dharmam
-https://sxcce.dpdns.org/jtv/300529.m3u8
-#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143132_ld_h15_aa.png?lock=720x540" tvg-language="Telugu" group-title="Telugu",History Tv18 Telugu HD
-https://sxcce.dpdns.org/live/5872.m3u8
-#EXTINF:-1 tvg-id="300085" tvg-logo="https://img.media.jio.com/imagespublic/44/61/HMTV_1574670435424_tv.jpg" tvg-language="Telugu" group-title="Telugu",HM TV
-https://sxcce.dpdns.org/jtv/300085.m3u8
-#EXTINF:-1 tvg-id="300140" tvg-logo="https://img.media.jio.com/imagespublic/33/31/INews_1574691889631_tv.jpg" tvg-language="Telugu" group-title="Telugu",i News
-https://sxcce.dpdns.org/jtv/300140.m3u8
-#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Kushi_TV.png" tvg-language="Telugu" group-title="Telugu",Kushi TV Telugu
-https://sxcce.dpdns.org/live/5868.m3u8
-#EXTINF:-1 tvg-id="301947" tvg-logo="https://img.media.jio.com/tvpimages/77/28/301947_1742459568920_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Mahaa Bhakthi
-https://sxcce.dpdns.org/jtv/301947.m3u8
-#EXTINF:-1 tvg-id="301852" tvg-logo="https://img.media.jio.com/tvpimages/26/71/301852_1754936730444_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Mahaa Max
-https://sxcce.dpdns.org/jtv/301852.m3u8
-#EXTINF:-1 tvg-id="301630" tvg-logo="https://img.media.jio.com/imagespublic/53/9/301630_1707140383126_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Mahaa News
-https://sxcce.dpdns.org/jtv/301630.m3u8
-#EXTINF:-1 tvg-logo="https://sxcce.dpdns.org/logo/b6ca50dea6802f4d.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ffc%2FNatgeologo.svg%2F960px-Natgeologo.svg.png&f=https%3A%2F%2Flo1.in%2Find%2Fntge.png" tvg-language="Telugu" group-title="Telugu",NAT Geo FHD Telugu
-https://sxcce.dpdns.org/live/150685.m3u8
-#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143571_ld_h15_aa.png?lock=720x540" tvg-language="Telugu" group-title="Telugu",NAT Geo Wild FHD Telugu
-https://sxcce.dpdns.org/live/150686.m3u8
-#EXTINF:-1 tvg-id="301673" tvg-logo="https://img.media.jio.com/tvpimages/6/95/301673_1754937005849_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",News 360
-https://sxcce.dpdns.org/jtv/301673.m3u8
-#EXTINF:-1 tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Nick.png" tvg-language="Telugu" group-title="Telugu",Nick HD Telugu
-https://sxcce.dpdns.org/live/150683.m3u8
-#EXTINF:-1 tvg-logo="https://lo1.in/ind/nickj.png" tvg-language="Telugu" group-title="Telugu",Nick Junior FHD Telugu
-https://sxcce.dpdns.org/live/150684.m3u8
-#EXTINF:-1 tvg-id="300077" tvg-logo="https://img.media.jio.com/imagespublic/10/0/NTV_1574694185281_tv.jpg" tvg-language="Telugu" group-title="Telugu",NTV Telugu
-https://sxcce.dpdns.org/jtv/300077.m3u8
-#EXTINF:-1 tvg-id="301215" tvg-logo="https://img.media.jio.com/imagespublic/15/79/301215_1648278382426_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",PMC Telugu
-https://sxcce.dpdns.org/jtv/301215.m3u8
-#EXTINF:-1 tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Pogo.png" tvg-language="Telugu" group-title="Telugu",POGO HD Telugu
-https://sxcce.dpdns.org/live/150682.m3u8
-#EXTINF:-1 tvg-id="301363" tvg-logo="https://img.media.jio.com/imagespublic/48/34/301363_1680015317472_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Prime9 Plus
-https://sxcce.dpdns.org/jtv/301363.m3u8
-#EXTINF:-1 tvg-id="300118" tvg-logo="https://img.media.jio.com/imagespublic/42/8/RajMusicTelugu_1574695126549_tv.jpg" tvg-language="Telugu" group-title="Telugu",Raj Musix Telugu
-https://sxcce.dpdns.org/jtv/300118.m3u8
-#EXTINF:-1 tvg-id="300084" tvg-logo="https://img.media.jio.com/imagespublic/18/25/RajNewsTelugu_1574671122921_tv.jpg" tvg-language="Telugu" group-title="Telugu",Raj News Telugu
-https://sxcce.dpdns.org/jtv/300084.m3u8
-#EXTINF:-1 tvg-id="301785" tvg-logo="https://img.media.jio.com/imagespublic/60/87/301785_1723205464668_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Sai TV Telugu
-https://sxcce.dpdns.org/jtv/301785.m3u8
-#EXTINF:-1 tvg-id="300066" tvg-logo="https://img.media.jio.com/imagespublic/36/23/300066_1711448894236_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Sakshi tv
-https://sxcce.dpdns.org/jtv/300066.m3u8
-#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143799_ld_h15_aa.png?lock=720x540" tvg-language="Telugu" group-title="Telugu",Sony BBC Earth HD Telugu
-https://sxcce.dpdns.org/live/5867.m3u8
-#EXTINF:-1 tvg-id="301739" tvg-logo="https://img.media.jio.com/tvpimages/69/98/301739_1758886925512_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Sony Sports Ten 4 Telugu
-https://sxcce.dpdns.org/jtv/301739.m3u8
-#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s159100_ld_h15_aa.png?lock=720x540" tvg-language="Telugu" group-title="Telugu",Sony Yay Telugu
-https://sxcce.dpdns.org/live/5866.m3u8
-#EXTINF:-1 tvg-id="300541" tvg-logo="https://img.media.jio.com/imagespublic/92/11/SriVenkateshwarBhakti_1602345066373_tv.jpg" tvg-language="Telugu" group-title="Telugu",Sri Venkateshwar Bhakti
-https://sxcce.dpdns.org/jtv/300541.m3u8
-#EXTINF:-1 tvg-id="302110" tvg-logo="https://img.media.jio.com/tvpimages/93/74/302110_1792337881323_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Star Maa
-https://sxcce.dpdns.org/jtv/302110.m3u8
-#EXTINF:-1 tvg-id="302001" tvg-logo="https://img.media.jio.com/tvpimages/92/8/302001_1753187715915_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Star Maa Gold
-https://sxcce.dpdns.org/jtv/302001.m3u8
-#EXTINF:-1 tvg-id="301986" tvg-logo="https://img.media.jio.com/tvpimages/61/7/301986_1749652712205_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Star Maa HD
-https://sxcce.dpdns.org/jtv/301986.m3u8
-#EXTINF:-1 tvg-id="301985" tvg-logo="https://img.media.jio.com/tvpimages/39/9/301985_1749652884224_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Star Maa Movies
-https://sxcce.dpdns.org/jtv/301985.m3u8
-#EXTINF:-1 tvg-id="301978" tvg-logo="https://img.media.jio.com/tvpimages/84/38/301978_1749652834239_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Star Maa Movies HD
-https://sxcce.dpdns.org/jtv/301978.m3u8
-#EXTINF:-1 tvg-id="301996" tvg-logo="https://img.media.jio.com/tvpimages/80/40/301996_1753183284182_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Star Maa Music
-https://sxcce.dpdns.org/jtv/301996.m3u8
-#EXTINF:-1 tvg-id="302119" tvg-logo="https://img.media.jio.com/tvpimages/26/67/302119_1753202588449_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Star Sports 1 Telugu
-https://sxcce.dpdns.org/jtv/302119.m3u8
-#EXTINF:-1 tvg-id="302123" tvg-logo="https://img.media.jio.com/tvpimages/19/57/302123_1753189676336_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Star Sports 1 Telugu HD
-https://sxcce.dpdns.org/jtv/302123.m3u8
-#EXTINF:-1 tvg-id="304029" tvg-logo="https://img.media.jio.com/tvpimages/63/39/304029_1759237888163_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Star Sports 2 Telugu
-https://sxcce.dpdns.org/jtv/304029.m3u8
-#EXTINF:-1 tvg-id="302121" tvg-logo="https://img.media.jio.com/tvpimages/84/67/302121_1753185948642_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Star Sports 2 Telugu HD
-https://sxcce.dpdns.org/jtv/302121.m3u8
-#EXTINF:-1 tvg-id="301236" tvg-logo="https://img.media.jio.com/tvpimages/30/74/301236_1785421985543_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Studio One
-https://sxcce.dpdns.org/jtv/301236.m3u8
-#EXTINF:-1 tvg-id="301476" tvg-logo="https://img.media.jio.com/imagespublic/67/8/301476_1688125294283_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Studio Yuva
-https://sxcce.dpdns.org/jtv/301476.m3u8
-#EXTINF:-1 tvg-id="300055" tvg-logo="https://img.media.jio.com/imagespublic/5/34/SubhavarthaTV_1574672176513_tv.jpg" tvg-language="Telugu" group-title="Telugu",Subhavaartha TV
-https://sxcce.dpdns.org/jtv/300055.m3u8
-#EXTINF:-1 tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/SVBG-3-Transparent.png" tvg-language="Telugu" group-title="Telugu",SVBC 3
-https://sxcce.dpdns.org/live/12733.m3u8
-#EXTINF:-1 tvg-id="301306" tvg-logo="https://img.media.jio.com/imagespublic/36/27/301306_1666889376682_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Swatantra News
-https://sxcce.dpdns.org/jtv/301306.m3u8
-#EXTINF:-1 tvg-id="300087" tvg-logo="https://img.media.jio.com/imagespublic/80/71/TNews_1574671498628_tv.jpg" tvg-language="Telugu" group-title="Telugu",T News
-https://sxcce.dpdns.org/jtv/300087.m3u8
-#EXTINF:-1 tvg-id="302136" tvg-logo="https://img.media.jio.com/tvpimages/19/37/302136_1751453571556_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",T SAT Nipuna
-https://sxcce.dpdns.org/jtv/302136.m3u8
-#EXTINF:-1 tvg-id="302137" tvg-logo="https://img.media.jio.com/tvpimages/53/1/302137_1751453709255_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",T SAT Vidya
-https://sxcce.dpdns.org/jtv/302137.m3u8
-#EXTINF:-1 tvg-logo="https://lo1.in/ind/flg.png" tvg-language="Telugu" group-title="Telugu",Tata Sky Telugu Cinema HD
-https://sxcce.dpdns.org/live/5871.m3u8
-#EXTINF:-1 tvg-id="301896" tvg-logo="https://img.media.jio.com/tvpimages/13/36/301896_1732844129222_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Telugu Naaptol
-https://sxcce.dpdns.org/jtv/301896.m3u8
-#EXTINF:-1 tvg-id="304249" tvg-logo="https://img.media.jio.com/tvpimages/91/67/304249_1788161005482_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",TeluguOne
-https://sxcce.dpdns.org/jtv/304249.m3u8
-#EXTINF:-1 tvg-id="300458" tvg-logo="https://img.media.jio.com/imagespublic/51/91/TV5News_1596203334663_tv.jpg" tvg-language="Telugu" group-title="Telugu",TV5 News
-https://sxcce.dpdns.org/jtv/300458.m3u8
-#EXTINF:-1 tvg-id="301138" tvg-logo="https://img.media.jio.com/tvpimages/86/54/301138_1776074880964_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",TV9 Telugu
-https://sxcce.dpdns.org/jtv/301138.m3u8
-#EXTINF:-1 tvg-id="300125" tvg-logo="https://img.media.jio.com/imagespublic/26/21/V6News_1574692772628_tv.jpg" tvg-language="Telugu" group-title="Telugu",V6 News
-https://sxcce.dpdns.org/jtv/300125.m3u8
-#EXTINF:-1 tvg-id="300129" tvg-logo="https://img.media.jio.com/imagespublic/52/34/Vanitha_1574692904132_tv.jpg" tvg-language="Telugu" group-title="Telugu",Vanitha
-https://sxcce.dpdns.org/jtv/300129.m3u8
-#EXTINF:-1 tvg-id="301172" tvg-logo="https://img.media.jio.com/imagespublic/81/11/301172_1643920559646_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Vissa
-https://sxcce.dpdns.org/jtv/301172.m3u8
-#EXTINF:-1 tvg-id="300346" tvg-logo="https://img.media.jio.com/tvpimages/36/74/300346_1768298488388_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Zee Cinemalu
-https://sxcce.dpdns.org/jtv/300346.m3u8
-#EXTINF:-1 tvg-id="304099" tvg-logo="https://img.media.jio.com/tvpimages/41/55/304099_1768467978244_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Zee Cinemalu HD
-https://sxcce.dpdns.org/jtv/304099.m3u8
-#EXTINF:-1 tvg-id="300348" tvg-logo="https://img.media.jio.com/tvpimages/46/63/300348_1750319139253_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Zee Telugu
-https://sxcce.dpdns.org/jtv/300348.m3u8
-#EXTINF:-1 tvg-id="304102" tvg-logo="https://img.media.jio.com/tvpimages/69/97/304102_1768463477407_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Zee Telugu HD
-https://sxcce.dpdns.org/jtv/304102.m3u8
-#EXTINF:-1 tvg-id="301705" tvg-logo="https://img.media.jio.com/tvpimages/5/33/301705_1793258046808_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Zee Telugu News
-https://sxcce.dpdns.org/jtv/301705.m3u8
+#EXTINF:-1 tvg-id="304290" tvg-logo="https://img.media.jio.com/tvpimages/52/66/304290_1794986078089_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",ABP Nadu
+https://sxcce.dpdns.org/jtv/304290.m3u8
+#EXTINF:-1 tvg-id="301888" tvg-logo="https://img.media.jio.com/tvpimages/2/59/301888_1732644604478_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Jaya Plus
+https://sxcce.dpdns.org/jtv/301888.m3u8
+#EXTINF:-1 tvg-id="300181" tvg-logo="https://img.media.jio.com/imagespublic/44/47/KalaignarSeithigal_1574668080456_tv.jpg" tvg-language="Tamil" group-title="Tamil",Kalaignar Seithigal
+https://sxcce.dpdns.org/jtv/300181.m3u8
+#EXTINF:-1 tvg-id="301367" tvg-logo="https://img.media.jio.com/imagespublic/79/60/301367_1680015872748_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",M Nadu
+https://sxcce.dpdns.org/jtv/301367.m3u8
+#EXTINF:-1 tvg-id="301724" tvg-logo="https://img.media.jio.com/imagespublic/94/69/301724_1717607370466_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Madhimugam TV
+https://sxcce.dpdns.org/jtv/301724.m3u8
+#EXTINF:-1 tvg-id="300148" tvg-logo="https://img.media.jio.com/imagespublic/48/28/MalaiMurasu_1574668315897_tv.jpg" tvg-language="Tamil" group-title="Tamil",Malaimurasu Seithigal
+https://sxcce.dpdns.org/jtv/300148.m3u8
+#EXTINF:-1 tvg-id="300091" tvg-logo="https://img.media.jio.com/tvpimages/41/37/300091_1754938065512_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",News7 Tamil
+https://sxcce.dpdns.org/jtv/300091.m3u8
+#EXTINF:-1 tvg-id="300279" tvg-logo="https://img.media.jio.com/tvpimages/47/4/300279_1776973425528_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",News18 Tamil Nadu
+https://sxcce.dpdns.org/jtv/300279.m3u8
+#EXTINF:-1 tvg-id="300507" tvg-logo="https://img.media.jio.com/imagespublic/40/61/NewsJ_1598533924312_tv.jpg" tvg-language="Tamil" group-title="Tamil",News J
+https://sxcce.dpdns.org/jtv/300507.m3u8
+#EXTINF:-1 tvg-id="301474" tvg-logo="https://img.media.jio.com/imagespublic/33/85/301474_1688124596542_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",News Tamil 24x7
+https://sxcce.dpdns.org/jtv/301474.m3u8
+#EXTINF:-1 tvg-id="300070" tvg-logo="https://img.media.jio.com/imagespublic/56/95/PolimerNews_1574670851302_tv.jpg" tvg-language="Tamil" group-title="Tamil",Polimer News
+https://sxcce.dpdns.org/jtv/300070.m3u8
+#EXTINF:-1 tvg-id="300092" tvg-logo="https://img.media.jio.com/imagespublic/4/45/PuthiyaThalimurai_1574695054999_tv.jpg" tvg-language="Tamil" group-title="Tamil",Puthiya Thalaimurai
+https://sxcce.dpdns.org/jtv/300092.m3u8
+#EXTINF:-1 tvg-id="301192" tvg-logo="https://img.media.jio.com/imagespublic/57/91/301192_1645625074879_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Raj News 24x7
+https://sxcce.dpdns.org/jtv/301192.m3u8
+#EXTINF:-1 tvg-id="300089" tvg-logo="https://img.media.jio.com/imagespublic/36/41/SathiyamTV_1574671354916_tv.jpg" tvg-language="Tamil" group-title="Tamil",Sathiyam TV
+https://sxcce.dpdns.org/jtv/300089.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjOoFzn8tR3uFWEdS7P6j2Za778IIguy2IRW30iWq2N0qjLoWfaFGug6n6AVXsW3PDu4s&usqp=CAU" tvg-language="Tamil" group-title="Tamil",Sun TV News HD
+https://sxcce.dpdns.org/live/149915.m3u8
+#EXTINF:-1 tvg-id="301719" tvg-logo="https://img.media.jio.com/imagespublic/31/67/301719_1717061594995_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Tamil Janam
+https://sxcce.dpdns.org/jtv/301719.m3u8
+#EXTINF:-1 tvg-id="301636" tvg-logo="https://img.media.jio.com/tvpimages/30/33/301636_1754938766058_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Tamilan Television
+https://sxcce.dpdns.org/jtv/301636.m3u8
+#EXTINF:-1 tvg-id="300151" tvg-logo="https://img.media.jio.com/tvpimages/72/24/300151_1733311025163_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Thanthi TV
+https://sxcce.dpdns.org/jtv/300151.m3u8
+#EXTINF:-1 tvg-id="301654" tvg-logo="https://img.media.jio.com/tvpimages/23/10/301654_1754938831454_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Velicham TV
+https://sxcce.dpdns.org/jtv/301654.m3u8
+#EXTINF:-1 tvg-id="301851" tvg-logo="https://img.media.jio.com/imagespublic/87/59/301851_1728406443717_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Win TV
+https://sxcce.dpdns.org/jtv/301851.m3u8
