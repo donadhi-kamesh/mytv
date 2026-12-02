@@ -1,6 +1,6 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://lo1.in/ind/gemi.png" tvg-language="Telugu" group-title="Telugu",Gemini TV FHD
-https://sxcce.dpdns.org/live/33504.m3u8
+#EXTINF:-1 tvg-logo="https://lo1.in/ind/gemi.png" tvg-language="Telugu" group-title="Telugu",Gemini TV
+https://152.70.68.171/tv/live/33504.m3u8
 #EXTINF:-1 tvg-id="304102" tvg-logo="https://img.media.jio.com/tvpimages/69/97/304102_1768463477407_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Zee Telugu HD
 https://152.70.68.171/tv/jtv/304102.m3u8
 #EXTINF:-1 tvg-id="301986" tvg-logo="https://img.media.jio.com/tvpimages/61/7/301986_1749652712205_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Star Maa HD
