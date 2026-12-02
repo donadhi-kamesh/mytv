@@ -1,6 +1,9 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://lo1.in/ind/gemi.png" tvg-language="Telugu" group-title="Telugu",Gemini TV FHD
-https://sxcce.dpdns.org/live/33504.m3u8
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/304174
+https://sxcce.dpdns.org/jtv/sun/304174.mpd
 #EXTINF:-1 tvg-id="304102" tvg-logo="https://img.media.jio.com/tvpimages/69/97/304102_1768463477407_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Zee Telugu HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -22,7 +25,10 @@ https://sxcce.dpdns.org/jtv/sun/301701.mpd
 #KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/301702
 https://sxcce.dpdns.org/jtv/sun/301702.mpd
 #EXTINF:-1 tvg-logo="https://lo1.in/ind/gemmv.png" tvg-language="Telugu" group-title="Telugu",Gemini Movies FHD
-https://sxcce.dpdns.org/live/133483.m3u8
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/304171
+https://sxcce.dpdns.org/jtv/sun/304171.mpd
 #EXTINF:-1 tvg-id="304099" tvg-logo="https://img.media.jio.com/tvpimages/41/55/304099_1768467978244_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Zee Cinemalu HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -44,9 +50,15 @@ https://sxcce.dpdns.org/jtv/sun/302001.mpd
 #KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/301703
 https://sxcce.dpdns.org/jtv/sun/301703.mpd
 #EXTINF:-1 tvg-logo="https://lo1.in/ind/gemncmy.png" tvg-language="Telugu" group-title="Telugu",Gemini Comedy HD
-https://sxcce.dpdns.org/live/150676.m3u8
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/304163
+https://sxcce.dpdns.org/jtv/sun/304163.mpd
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Gemini_Life.png" tvg-language="Telugu" group-title="Telugu",Gemini Life HD
-https://sxcce.dpdns.org/live/131992.m3u8
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/304158
+https://sxcce.dpdns.org/jtv/sun/304158.mpd
 #EXTINF:-1 tvg-id="301696" tvg-logo="https://img.media.jio.com/tvpimages/60/82/301696_1753178033326_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",ETV Life
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -58,7 +70,10 @@ https://sxcce.dpdns.org/jtv/sun/301696.mpd
 #KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/301996
 https://sxcce.dpdns.org/jtv/sun/301996.mpd
 #EXTINF:-1 tvg-logo="https://lo1.in/ind/flg.png" tvg-language="Telugu" group-title="Telugu",Gemini Music Telugu
-https://sxcce.dpdns.org/live/5870.m3u8
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/304172
+https://sxcce.dpdns.org/jtv/sun/304172.mpd
 #EXTINF:-1 tvg-id="301695" tvg-logo="https://img.media.jio.com/tvpimages/47/30/301695_1787769114868_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",ETV Music
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -130,19 +145,37 @@ https://sxcce.dpdns.org/jtv/sun/302121.mpd
 #KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/301739
 https://sxcce.dpdns.org/jtv/sun/301739.mpd
 #EXTINF:-1 tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Nick.png" tvg-language="Telugu" group-title="Telugu",Nick HD Telugu
-https://sxcce.dpdns.org/live/150683.m3u8
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/301550
+https://sxcce.dpdns.org/jtv/sun/301550.mpd
 #EXTINF:-1 tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Pogo.png" tvg-language="Telugu" group-title="Telugu",POGO HD Telugu
-https://sxcce.dpdns.org/live/150682.m3u8
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/301584
+https://sxcce.dpdns.org/jtv/sun/301584.mpd
 #EXTINF:-1 tvg-logo="https://lo1.in/ind/nickj.png" tvg-language="Telugu" group-title="Telugu",Nick Junior FHD Telugu
-https://sxcce.dpdns.org/live/150684.m3u8
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/301164
+https://sxcce.dpdns.org/jtv/sun/301164.mpd
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s159100_ld_h15_aa.png?lock=720x540" tvg-language="Telugu" group-title="Telugu",Sony Yay Telugu
 https://sxcce.dpdns.org/live/5866.m3u8
 #EXTINF:-1 tvg-logo="https://sxcce.dpdns.org/logo/2b275d6c36140f98.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F80%2FCartoon_Network_2010_logo.svg%2F960px-Cartoon_Network_2010_logo.svg.png&f=https%3A%2F%2Flo1.in%2Find%2Fcrtnet.png" tvg-language="Telugu" group-title="Telugu",Cartoon Network HD Telugu
-https://sxcce.dpdns.org/live/150687.m3u8
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/304059
+https://sxcce.dpdns.org/jtv/sun/304059.mpd
 #EXTINF:-1 tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Discovery%20Kids.png" tvg-language="Telugu" group-title="Telugu",Discovery Kids HD Telugu
-https://sxcce.dpdns.org/live/150679.m3u8
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/301581
+https://sxcce.dpdns.org/jtv/sun/301581.mpd
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002Z0DG5.png?lock=720x540" tvg-language="Tamil" group-title="Tamil",Sun TV FHD
-https://sxcce.dpdns.org/live/89811.m3u8
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/304175
+https://sxcce.dpdns.org/jtv/sun/304175.mpd
 #EXTINF:-1 tvg-id="302085" tvg-logo="https://img.media.jio.com/tvpimages/41/51/302085_1768758078020_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Star Vijay HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -184,7 +217,10 @@ https://sxcce.dpdns.org/jtv/sun/300100.mpd
 #KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/300113
 https://sxcce.dpdns.org/jtv/sun/300113.mpd
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002Z1SVS.png?lock=720x540" tvg-language="Tamil" group-title="Tamil",KTV FHD
-https://sxcce.dpdns.org/live/89808.m3u8
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/304170
+https://sxcce.dpdns.org/jtv/sun/304170.mpd
 #EXTINF:-1 tvg-id="304103" tvg-logo="https://img.media.jio.com/tvpimages/59/93/304103_1768463712650_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Zee Thirai HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -206,9 +242,15 @@ https://sxcce.dpdns.org/jtv/sun/301890.mpd
 #KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/301189
 https://sxcce.dpdns.org/jtv/sun/301189.mpd
 #EXTINF:-1 tvg-logo="https://lo1.in/ind/sunlf.png" tvg-language="Tamil" group-title="Tamil",Sun Life TV HD
-https://sxcce.dpdns.org/live/33624.m3u8
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/304157
+https://sxcce.dpdns.org/jtv/sun/304157.mpd
 #EXTINF:-1 tvg-logo="https://sund-images.sunnxt.com/194395/300x300_SunGeminiMusic_194395_eb097e5d-aef2-4f2b-a04f-3c48760c6e96.png" tvg-language="Tamil" group-title="Tamil",Sun Music FHD
-https://sxcce.dpdns.org/live/89810.m3u8
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/304173
+https://sxcce.dpdns.org/jtv/sun/304173.mpd
 #EXTINF:-1 tvg-id="302111" tvg-logo="https://img.media.jio.com/tvpimages/35/14/302111_1753203109581_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Vijay Takkar
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -225,11 +267,17 @@ https://sxcce.dpdns.org/jtv/sun/301889.mpd
 #KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/301191
 https://sxcce.dpdns.org/jtv/sun/301191.mpd
 #EXTINF:-1 tvg-logo="https://lo1.in/ind/flg.png" tvg-language="Tamil" group-title="Tamil",Adithya TV Tamil
-https://sxcce.dpdns.org/live/5859.m3u8
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/304161
+https://sxcce.dpdns.org/jtv/sun/304161.mpd
 #EXTINF:-1 tvg-logo="https://lo1.in/ind/siripol.png" tvg-language="Tamil" group-title="Tamil",Sirippoli SD
 https://sxcce.dpdns.org/live/197137.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjOoFzn8tR3uFWEdS7P6j2Za778IIguy2IRW30iWq2N0qjLoWfaFGug6n6AVXsW3PDu4s&usqp=CAU" tvg-language="Tamil" group-title="Tamil",Sun TV News HD
-https://sxcce.dpdns.org/live/149915.m3u8
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/304155
+https://sxcce.dpdns.org/jtv/sun/304155.mpd
 #EXTINF:-1 tvg-id="300151" tvg-logo="https://img.media.jio.com/tvpimages/72/24/300151_1733311025163_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Thanthi TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -301,21 +349,42 @@ https://sxcce.dpdns.org/jtv/sun/302120.mpd
 #KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/304240
 https://sxcce.dpdns.org/jtv/sun/304240.mpd
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002Z1TS1.png?lock=720x540" tvg-language="Tamil" group-title="Tamil",Chutti TV Tamil
-https://sxcce.dpdns.org/live/5856.m3u8
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/304154
+https://sxcce.dpdns.org/jtv/sun/304154.mpd
 #EXTINF:-1 tvg-logo="https://sxcce.dpdns.org/logo/2b275d6c36140f98.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F80%2FCartoon_Network_2010_logo.svg%2F960px-Cartoon_Network_2010_logo.svg.png&f=https%3A%2F%2Flo1.in%2Find%2Fcn.png" tvg-language="Tamil" group-title="Tamil",Cartoon Network HD Tamil
-https://sxcce.dpdns.org/live/132250.m3u8
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/304059
+https://sxcce.dpdns.org/jtv/sun/304059.mpd
 #EXTINF:-1 tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Pogo.png" tvg-language="Tamil" group-title="Tamil",POGO HD Tamil
-https://sxcce.dpdns.org/live/132245.m3u8
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/301584
+https://sxcce.dpdns.org/jtv/sun/301584.mpd
 #EXTINF:-1 tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Nick.png" tvg-language="Tamil" group-title="Tamil",Nick HD Tamil
-https://sxcce.dpdns.org/live/132246.m3u8
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/301550
+https://sxcce.dpdns.org/jtv/sun/301550.mpd
 #EXTINF:-1 tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Discovery%20Kids.png" tvg-language="Tamil" group-title="Tamil",Discovery Kids HD Tamil
-https://sxcce.dpdns.org/live/132242.m3u8
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/301581
+https://sxcce.dpdns.org/jtv/sun/301581.mpd
 #EXTINF:-1 tvg-id="304061" tvg-logo="https://img.media.jio.com/tvpimages/15/95/304061_1764845031126_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Discovery Tamil
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/304061
 https://sxcce.dpdns.org/jtv/sun/304061.mpd
 #EXTINF:-1 tvg-logo="https://sxcce.dpdns.org/logo/b6ca50dea6802f4d.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ffc%2FNatgeologo.svg%2F960px-Natgeologo.svg.png&f=https%3A%2F%2Flo1.in%2Find%2Fnatget.png" tvg-language="Tamil" group-title="Tamil",NAT Geo FHD Tamil
-https://sxcce.dpdns.org/live/132248.m3u8
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/302076
+https://sxcce.dpdns.org/jtv/sun/302076.mpd
 #EXTINF:-1 tvg-logo="https://sxcce.dpdns.org/logo/ce953576baf7997a.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F20%2F2018_Animal_Planet_logo.svg%2F960px-2018_Animal_Planet_logo.svg.png&f=https%3A%2F%2Flo1.in%2Find%2Fanimplt.png" tvg-language="Tamil" group-title="Tamil",Animal Planet FHD Tamil
-https://sxcce.dpdns.org/live/132243.m3u8
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/304073
+https://sxcce.dpdns.org/jtv/sun/304073.mpd
