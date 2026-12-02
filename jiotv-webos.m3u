@@ -106,7 +106,7 @@ https://152.70.68.171/tv/jtv/302111.m3u8
 #EXTINF:-1 tvg-id="301889" tvg-logo="https://img.media.jio.com/tvpimages/95/92/301889_1732644802457_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Jaya Max
 https://152.70.68.171/tv/jtv/301889.m3u8
 #EXTINF:-1 tvg-id="301191" tvg-logo="https://img.media.jio.com/imagespublic/39/94/301191_1645624908108_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Raj Musix
-https://sxcce.dpdns.org/live/33584.m3u8
+https://152.70.68.171/tv/live/33584.m3u8
 #EXTINF:-1 tvg-logo="https://lo1.in/ind/flg.png" tvg-language="Tamil" group-title="Tamil",Adithya TV Tamil
 https://sxcce.dpdns.org/live/5859.m3u8
 #EXTINF:-1 tvg-logo="https://lo1.in/ind/siripol.png" tvg-language="Tamil" group-title="Tamil",Sirippoli SD
