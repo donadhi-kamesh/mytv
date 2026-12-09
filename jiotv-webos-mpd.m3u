@@ -55,10 +55,7 @@ https://sxcce.dpdns.org/jtv/sun/301703.mpd
 #KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/304163
 https://sxcce.dpdns.org/jtv/sun/304163.mpd
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Gemini_Life.png" tvg-language="Telugu" group-title="Telugu",Gemini Life HD
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/304158
-https://sxcce.dpdns.org/jtv/sun/304158.mpd
+https://sxcce.dpdns.org/live/131992.m3u8
 #EXTINF:-1 tvg-id="301696" tvg-logo="https://img.media.jio.com/tvpimages/60/82/301696_1753178033326_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",ETV Life
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -274,10 +271,7 @@ https://sxcce.dpdns.org/jtv/sun/304161.mpd
 #EXTINF:-1 tvg-logo="https://lo1.in/ind/siripol.png" tvg-language="Tamil" group-title="Tamil",Sirippoli SD
 https://sxcce.dpdns.org/live/197137.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjOoFzn8tR3uFWEdS7P6j2Za778IIguy2IRW30iWq2N0qjLoWfaFGug6n6AVXsW3PDu4s&usqp=CAU" tvg-language="Tamil" group-title="Tamil",Sun TV News HD
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/304155
-https://sxcce.dpdns.org/jtv/sun/304155.mpd
+https://sxcce.dpdns.org/live/149915.m3u8
 #EXTINF:-1 tvg-id="300151" tvg-logo="https://img.media.jio.com/tvpimages/72/24/300151_1733311025163_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Thanthi TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
