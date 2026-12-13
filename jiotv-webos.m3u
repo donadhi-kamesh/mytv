@@ -1,4 +1,4 @@
-#EXTM3U
+#EXTM3U url-tvg="https://raw.githubusercontent.com/donadhi-kamesh/mytv/main/epg.xml.gz,https://cdn.jsdelivr.net/gh/donadhi-kamesh/mytv@main/epg.xml.gz"
 #EXTINF:-1 tvg-logo="https://lo1.in/ind/gemi.png" tvg-language="Telugu" group-title="Telugu",Gemini TV FHD
 https://sxcce.dpdns.org/live/33504.m3u8
 #EXTINF:-1 tvg-id="304102" tvg-logo="https://img.media.jio.com/tvpimages/69/97/304102_1768463477407_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Zee Telugu HD

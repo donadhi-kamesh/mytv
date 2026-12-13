@@ -1,4 +1,4 @@
-#EXTM3U
+#EXTM3U url-tvg="https://raw.githubusercontent.com/donadhi-kamesh/mytv/main/epg.xml.gz,https://cdn.jsdelivr.net/gh/donadhi-kamesh/mytv@main/epg.xml.gz"
 #EXTINF:-1 tvg-logo="https://lo1.in/ind/gemi.png" tvg-language="Telugu" group-title="Telugu",Gemini TV FHD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey

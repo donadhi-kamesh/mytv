@@ -1,0 +1,43 @@
+name: Update EPG
+
+on:
+  schedule:
+    # Once daily at 01:30 UTC (07:00 IST) after upstream guides refresh
+    - cron: "30 1 * * *"
+  push:
+    branches: [main]
+    paths:
+      - "jiotv-webos-mpd.m3u"
+      - "jiotv-webos.m3u"
+      - "scripts/build_epg.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-epg
+  cancel-in-progress: true
+
+jobs:
+  build-epg:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build slim epg.xml.gz
+        run: python3 scripts/build_epg.py
+
+      - name: Commit updated EPG if changed
+        run: |
+          if [ -n "$(git status --porcelain epg.xml.gz)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add epg.xml.gz
+            git commit -m "Update epg.xml.gz [skip ci]"
+            git push
+          else
+            echo "epg.xml.gz unchanged"
+          fi
