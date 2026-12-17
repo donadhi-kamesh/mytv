@@ -151,18 +151,6 @@ https://sxcce.dpdns.org/jtv/304061.m3u8
 https://sxcce.dpdns.org/live/132248.m3u8
 #EXTINF:-1 tvg-logo="https://sxcce.dpdns.org/logo/ce953576baf7997a.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F20%2F2018_Animal_Planet_logo.svg%2F960px-2018_Animal_Planet_logo.svg.png&f=https%3A%2F%2Flo1.in%2Find%2Fanimplt.png" tvg-language="Tamil" group-title="Tamil",Animal Planet FHD Tamil
 https://sxcce.dpdns.org/live/132243.m3u8
-#EXTINF:-1 tvg-id="302123" tvg-logo="https://img.media.jio.com/tvpimages/19/57/302123_1753189676336_l_medium.jpg" tvg-language="Telugu" group-title="Sports",Star Sports 1 Telugu HD
-https://sxcce.dpdns.org/live/1455344.m3u8
-#EXTINF:-1 tvg-id="302121" tvg-logo="https://img.media.jio.com/tvpimages/84/67/302121_1753185948642_l_medium.jpg" tvg-language="Telugu" group-title="Sports",Star Sports 2 Telugu HD
-https://sxcce.dpdns.org/jtv/302121.m3u8
-#EXTINF:-1 tvg-id="301739" tvg-logo="https://img.media.jio.com/tvpimages/69/98/301739_1758886925512_l_medium.jpg" tvg-language="Telugu" group-title="Sports",Sony Sports Ten 4 Telugu
-https://sxcce.dpdns.org/jtv/301739.m3u8
-#EXTINF:-1 tvg-id="302122" tvg-logo="https://img.media.jio.com/tvpimages/19/19/302122_1753202507581_l_medium.jpg" tvg-language="Tamil" group-title="Sports",Star Sports 1 Tamil HD
-https://sxcce.dpdns.org/live/132102.m3u8
-#EXTINF:-1 tvg-id="302120" tvg-logo="https://img.media.jio.com/tvpimages/50/43/302120_1753202207980_l_medium.jpg" tvg-language="Tamil" group-title="Sports",Star Sports 2 Tamil HD
-https://sxcce.dpdns.org/live/1105697.m3u8
-#EXTINF:-1 tvg-id="304240" tvg-logo="https://img.media.jio.com/tvpimages/21/10/304240_1787558466383_l_medium.jpg" tvg-language="Tamil" group-title="Sports",Sony Sports Ten 4 Tamil
-https://sxcce.dpdns.org/jtv/304240.m3u8
 #EXTINF:-1 tvg-id="301981" tvg-logo="https://img.media.jio.com/tvpimages/76/32/301981_1796891747393_l_medium.jpg" tvg-language="English" group-title="Sports",Star Sports 1 HD
 https://sxcce.dpdns.org/live/33619.m3u8
 #EXTINF:-1 tvg-id="301983" tvg-logo="https://img.media.jio.com/tvpimages/41/51/301983_1768757796137_l_medium.jpg" tvg-language="English" group-title="Sports",Star Sports 2 HD
@@ -171,6 +159,14 @@ https://sxcce.dpdns.org/live/97523.m3u8
 https://sxcce.dpdns.org/live/132083.m3u8
 #EXTINF:-1 tvg-id="301229" tvg-logo="https://img.media.jio.com/tvpimages/56/36/301229_1760688473714_l_medium.jpg" tvg-language="Hindi" group-title="Sports",Star Sports 2 Hindi HD
 https://sxcce.dpdns.org/jtv/301229.m3u8
+#EXTINF:-1 tvg-id="302123" tvg-logo="https://img.media.jio.com/tvpimages/19/57/302123_1753189676336_l_medium.jpg" tvg-language="Telugu" group-title="Sports",Star Sports 1 Telugu HD
+https://sxcce.dpdns.org/live/1455344.m3u8
+#EXTINF:-1 tvg-id="302121" tvg-logo="https://img.media.jio.com/tvpimages/84/67/302121_1753185948642_l_medium.jpg" tvg-language="Telugu" group-title="Sports",Star Sports 2 Telugu HD
+https://sxcce.dpdns.org/jtv/302121.m3u8
+#EXTINF:-1 tvg-id="302122" tvg-logo="https://img.media.jio.com/tvpimages/19/19/302122_1753202507581_l_medium.jpg" tvg-language="Tamil" group-title="Sports",Star Sports 1 Tamil HD
+https://sxcce.dpdns.org/live/132102.m3u8
+#EXTINF:-1 tvg-id="302120" tvg-logo="https://img.media.jio.com/tvpimages/50/43/302120_1753202207980_l_medium.jpg" tvg-language="Tamil" group-title="Sports",Star Sports 2 Tamil HD
+https://sxcce.dpdns.org/live/1105697.m3u8
 #EXTINF:-1 tvg-id="302113" tvg-logo="https://img.media.jio.com/tvpimages/96/65/302113_1753203781039_l_medium.jpg" tvg-language="English" group-title="Sports",Star Sports Select 1 HD
 https://sxcce.dpdns.org/live/97522.m3u8
 #EXTINF:-1 tvg-id="302114" tvg-logo="https://img.media.jio.com/tvpimages/98/79/302114_1763719750811_l_medium.jpg" tvg-language="English" group-title="Sports",Star Sports Select 2 HD
@@ -185,6 +181,10 @@ https://sxcce.dpdns.org/jtv/300256.m3u8
 https://sxcce.dpdns.org/live/33614.m3u8
 #EXTINF:-1 tvg-id="300255" tvg-logo="https://img.media.jio.com/tvpimages/1/58/300255_1795257251293_l_medium.jpg" tvg-language="Hindi" group-title="Sports",Sony Sports Ten 3 Hindi HD
 https://sxcce.dpdns.org/jtv/300255.m3u8
+#EXTINF:-1 tvg-id="301739" tvg-logo="https://img.media.jio.com/tvpimages/69/98/301739_1758886925512_l_medium.jpg" tvg-language="Telugu" group-title="Sports",Sony Sports Ten 4 Telugu
+https://sxcce.dpdns.org/jtv/301739.m3u8
+#EXTINF:-1 tvg-id="304240" tvg-logo="https://img.media.jio.com/tvpimages/21/10/304240_1787558466383_l_medium.jpg" tvg-language="Tamil" group-title="Sports",Sony Sports Ten 4 Tamil
+https://sxcce.dpdns.org/jtv/304240.m3u8
 #EXTINF:-1 tvg-id="300258" tvg-logo="https://img.media.jio.com/tvpimages/31/97/300258_1794527778952_l_medium.jpg" tvg-language="English" group-title="Sports",Sony Sports Ten 5 HD
 https://sxcce.dpdns.org/jtv/300258.m3u8
 #EXTINF:-1 tvg-id="301591" tvg-logo="https://img.media.jio.com/tvpimages/16/0/301591_1764577877332_l_medium.jpg" tvg-language="English" group-title="Sports",Eurosport HD
