@@ -51,7 +51,10 @@
     "enabled": true,
     "urls": [
       "https://raw.githubusercontent.com/doctor-8trange/zyphora/main/data/sony.m3u",
-      "https://raw.githubusercontent.com/doctor-8trange/zyphx8/main/data/fancode.m3u"
+      "https://raw.githubusercontent.com/doctor-8trange/zyphx8/main/data/fancode.m3u",
+      "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.m3u",
+      "https://raw.githubusercontent.com/doctor-8trange/quarnex/refs/heads/main/data/zee5.m3u",
+      "https://raw.githubusercontent.com/doctor-8trange/nexphi0/refs/heads/main/data/icc.m3u"
     ]
   },
   "epg": {
