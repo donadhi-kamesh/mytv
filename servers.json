@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "mytvMpd": {
+    "urls": [
+      "https://raw.githubusercontent.com/donadhi-kamesh/mytv/main/jiotv-webos-mpd.m3u",
+      "https://cdn.jsdelivr.net/gh/donadhi-kamesh/mytv@main/jiotv-webos-mpd.m3u"
+    ]
+  },
+  "mytvHls": {
+    "enabled": true,
+    "urls": [
+      "https://raw.githubusercontent.com/donadhi-kamesh/mytv/main/jiotv-webos.m3u",
+      "https://cdn.jsdelivr.net/gh/donadhi-kamesh/mytv@main/jiotv-webos.m3u"
+    ]
+  },
+  "streamflex": {
+    "enabled": true,
+    "siteUrl": "https://sflexzio.pages.dev/",
+    "playlistUrl": "https://littlecoder.dev/Web/pl.php",
+    "authKey": "sfx_w0rk3r_s3cr3t_2024",
+    "userAgent": "Mozilla/5.0",
+    "backupUrl": "http://sflex.fun/Sflex-Jio/ZioTvPlus.php",
+    "backupUserAgent": "TiviMate/4.7.0"
+  },
+  "starshare": {
+    "enabled": true,
+    "urls": [
+      "https://sflex.fun/SFlex-StarShare/playlist.php"
+    ],
+    "userAgent": "TiviMate/4.7.0",
+    "filter": "india"
+  },
+  "epg": {
+    "primaryUrls": [
+      "https://raw.githubusercontent.com/donadhi-kamesh/mytv/main/epg.xml.gz",
+      "https://cdn.jsdelivr.net/gh/donadhi-kamesh/mytv@main/epg.xml.gz",
+      "https://cdn.jsdelivr.net/gh/rajveer-mahida-groovy/india-epg-guides@main/guides/airtelxstream.in.xml.gz"
+    ],
+    "secondaryUrls": [
+      "https://ganesht2305.github.io/india-epg/epg.xml.gz",
+      "https://cdn.jsdelivr.net/gh/GaneshT2305/india-epg@main/epg.xml.gz"
+    ]
+  }
+}
