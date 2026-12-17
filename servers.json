@@ -1,5 +1,11 @@
 {
   "version": 1,
+  "defaultOrder": [
+    "sflex",
+    "mytv-mpd",
+    "starshare",
+    "mytv-hls"
+  ],
   "mytvMpd": {
     "urls": [
       "https://raw.githubusercontent.com/donadhi-kamesh/mytv/main/jiotv-webos-mpd.m3u",
