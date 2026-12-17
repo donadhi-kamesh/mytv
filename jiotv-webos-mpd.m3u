@@ -126,21 +126,21 @@ https://sxcce.dpdns.org/jtv/sun/301518.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/300066
 https://sxcce.dpdns.org/jtv/sun/300066.mpd
-#EXTINF:-1 tvg-id="302123" tvg-logo="https://img.media.jio.com/tvpimages/19/57/302123_1753189676336_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Star Sports 1 Telugu HD
+#EXTINF:-1 tvg-id="300125" tvg-logo="https://img.media.jio.com/imagespublic/26/21/V6News_1574692772628_tv.jpg" tvg-language="Telugu" group-title="Telugu",V6 News
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/302123
-https://sxcce.dpdns.org/jtv/sun/302123.mpd
-#EXTINF:-1 tvg-id="302121" tvg-logo="https://img.media.jio.com/tvpimages/84/67/302121_1753185948642_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Star Sports 2 Telugu HD
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/300125
+https://sxcce.dpdns.org/jtv/sun/300125.mpd
+#EXTINF:-1 tvg-id="300541" tvg-logo="https://img.media.jio.com/imagespublic/92/11/SriVenkateshwarBhakti_1602345066373_tv.jpg" tvg-language="Telugu" group-title="Telugu",Sri Venkateshwar Bhakti
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/302121
-https://sxcce.dpdns.org/jtv/sun/302121.mpd
-#EXTINF:-1 tvg-id="301739" tvg-logo="https://img.media.jio.com/tvpimages/69/98/301739_1758886925512_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Sony Sports Ten 4 Telugu
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/300541
+https://sxcce.dpdns.org/jtv/sun/300541.mpd
+#EXTINF:-1 tvg-id="304152" tvg-logo="https://img.media.jio.com/tvpimages/25/92/304152_1777553512578_l_medium.jpg" tvg-language="Telugu" group-title="Telugu",Kushi TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/301739
-https://sxcce.dpdns.org/jtv/sun/301739.mpd
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/304152
+https://sxcce.dpdns.org/jtv/sun/304152.mpd
 #EXTINF:-1 tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Nick.png" tvg-language="Telugu" group-title="Telugu",Nick HD Telugu
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -327,21 +327,6 @@ https://sxcce.dpdns.org/jtv/sun/301192.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/300089
 https://sxcce.dpdns.org/jtv/sun/300089.mpd
-#EXTINF:-1 tvg-id="302122" tvg-logo="https://img.media.jio.com/tvpimages/19/19/302122_1753202507581_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Star Sports 1 Tamil HD
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/302122
-https://sxcce.dpdns.org/jtv/sun/302122.mpd
-#EXTINF:-1 tvg-id="302120" tvg-logo="https://img.media.jio.com/tvpimages/50/43/302120_1753202207980_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Star Sports 2 Tamil HD
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/302120
-https://sxcce.dpdns.org/jtv/sun/302120.mpd
-#EXTINF:-1 tvg-id="304240" tvg-logo="https://img.media.jio.com/tvpimages/21/10/304240_1787558466383_l_medium.jpg" tvg-language="Tamil" group-title="Tamil",Sony Sports Ten 4 Tamil
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/304240
-https://sxcce.dpdns.org/jtv/sun/304240.mpd
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002Z1TS1.png?lock=720x540" tvg-language="Tamil" group-title="Tamil",Chutti TV Tamil
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -382,3 +367,103 @@ https://sxcce.dpdns.org/jtv/sun/302076.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/304073
 https://sxcce.dpdns.org/jtv/sun/304073.mpd
+#EXTINF:-1 tvg-id="302123" tvg-logo="https://img.media.jio.com/tvpimages/19/57/302123_1753189676336_l_medium.jpg" tvg-language="Telugu" group-title="Sports",Star Sports 1 Telugu HD
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/302123
+https://sxcce.dpdns.org/jtv/sun/302123.mpd
+#EXTINF:-1 tvg-id="302121" tvg-logo="https://img.media.jio.com/tvpimages/84/67/302121_1753185948642_l_medium.jpg" tvg-language="Telugu" group-title="Sports",Star Sports 2 Telugu HD
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/302121
+https://sxcce.dpdns.org/jtv/sun/302121.mpd
+#EXTINF:-1 tvg-id="301739" tvg-logo="https://img.media.jio.com/tvpimages/69/98/301739_1758886925512_l_medium.jpg" tvg-language="Telugu" group-title="Sports",Sony Sports Ten 4 Telugu
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/301739
+https://sxcce.dpdns.org/jtv/sun/301739.mpd
+#EXTINF:-1 tvg-id="302122" tvg-logo="https://img.media.jio.com/tvpimages/19/19/302122_1753202507581_l_medium.jpg" tvg-language="Tamil" group-title="Sports",Star Sports 1 Tamil HD
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/302122
+https://sxcce.dpdns.org/jtv/sun/302122.mpd
+#EXTINF:-1 tvg-id="302120" tvg-logo="https://img.media.jio.com/tvpimages/50/43/302120_1753202207980_l_medium.jpg" tvg-language="Tamil" group-title="Sports",Star Sports 2 Tamil HD
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/302120
+https://sxcce.dpdns.org/jtv/sun/302120.mpd
+#EXTINF:-1 tvg-id="304240" tvg-logo="https://img.media.jio.com/tvpimages/21/10/304240_1787558466383_l_medium.jpg" tvg-language="Tamil" group-title="Sports",Sony Sports Ten 4 Tamil
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/304240
+https://sxcce.dpdns.org/jtv/sun/304240.mpd
+#EXTINF:-1 tvg-id="301981" tvg-logo="https://img.media.jio.com/tvpimages/76/32/301981_1796891747393_l_medium.jpg" tvg-language="English" group-title="Sports",Star Sports 1 HD
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/301981
+https://sxcce.dpdns.org/jtv/sun/301981.mpd
+#EXTINF:-1 tvg-id="301983" tvg-logo="https://img.media.jio.com/tvpimages/41/51/301983_1768757796137_l_medium.jpg" tvg-language="English" group-title="Sports",Star Sports 2 HD
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/301983
+https://sxcce.dpdns.org/jtv/sun/301983.mpd
+#EXTINF:-1 tvg-id="301982" tvg-logo="https://img.media.jio.com/tvpimages/5/6/301982_1760005839122_l_medium.jpg" tvg-language="Hindi" group-title="Sports",Star Sports 1 Hindi HD
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/301982
+https://sxcce.dpdns.org/jtv/sun/301982.mpd
+#EXTINF:-1 tvg-id="301229" tvg-logo="https://img.media.jio.com/tvpimages/56/36/301229_1760688473714_l_medium.jpg" tvg-language="Hindi" group-title="Sports",Star Sports 2 Hindi HD
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/301229
+https://sxcce.dpdns.org/jtv/sun/301229.mpd
+#EXTINF:-1 tvg-id="302113" tvg-logo="https://img.media.jio.com/tvpimages/96/65/302113_1753203781039_l_medium.jpg" tvg-language="English" group-title="Sports",Star Sports Select 1 HD
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/302113
+https://sxcce.dpdns.org/jtv/sun/302113.mpd
+#EXTINF:-1 tvg-id="302114" tvg-logo="https://img.media.jio.com/tvpimages/98/79/302114_1763719750811_l_medium.jpg" tvg-language="English" group-title="Sports",Star Sports Select 2 HD
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/302114
+https://sxcce.dpdns.org/jtv/sun/302114.mpd
+#EXTINF:-1 tvg-id="302117" tvg-logo="https://img.media.jio.com/tvpimages/78/2/302117_1753186010525_l_medium.jpg" tvg-language="English" group-title="Sports",Star Sports 3
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/302117
+https://sxcce.dpdns.org/jtv/sun/302117.mpd
+#EXTINF:-1 tvg-id="301246" tvg-logo="https://img.media.jio.com/tvpimages/88/40/301246_1760689455059_l_medium.jpg" tvg-language="Hindi" group-title="Sports",Star Sports Khel
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/301246
+https://sxcce.dpdns.org/jtv/sun/301246.mpd
+#EXTINF:-1 tvg-id="300256" tvg-logo="https://img.media.jio.com/tvpimages/5/8/300256_1795368509683_l_medium.jpg" tvg-language="English" group-title="Sports",Sony Sports Ten 1 HD
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/300256
+https://sxcce.dpdns.org/jtv/sun/300256.mpd
+#EXTINF:-1 tvg-id="300273" tvg-logo="https://img.media.jio.com/tvpimages/94/91/300273_1794527732203_l_medium.jpg" tvg-language="English" group-title="Sports",Sony Sports Ten 2 HD
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/300273
+https://sxcce.dpdns.org/jtv/sun/300273.mpd
+#EXTINF:-1 tvg-id="300255" tvg-logo="https://img.media.jio.com/tvpimages/1/58/300255_1795257251293_l_medium.jpg" tvg-language="Hindi" group-title="Sports",Sony Sports Ten 3 Hindi HD
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/300255
+https://sxcce.dpdns.org/jtv/sun/300255.mpd
+#EXTINF:-1 tvg-id="300258" tvg-logo="https://img.media.jio.com/tvpimages/31/97/300258_1794527778952_l_medium.jpg" tvg-language="English" group-title="Sports",Sony Sports Ten 5 HD
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/300258
+https://sxcce.dpdns.org/jtv/sun/300258.mpd
+#EXTINF:-1 tvg-id="301591" tvg-logo="https://img.media.jio.com/tvpimages/16/0/301591_1764577877332_l_medium.jpg" tvg-language="English" group-title="Sports",Eurosport HD
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/301591
+https://sxcce.dpdns.org/jtv/sun/301591.mpd
+#EXTINF:-1 tvg-id="300006" tvg-logo="https://img.media.jio.com/imagespublic/17/8/DDSports_1579505057008_tv.jpg" tvg-language="Hindi" group-title="Sports",DD Sports
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sxcce.dpdns.org/jtv/ck/300006
+https://sxcce.dpdns.org/jtv/sun/300006.mpd
