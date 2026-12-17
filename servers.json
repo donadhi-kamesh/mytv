@@ -1,8 +1,8 @@
 {
   "version": 1,
   "defaultOrder": [
-    "sflex",
     "mytv-mpd",
+    "sflex",
     "starshare",
     "mytv-hls"
   ],
