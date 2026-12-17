@@ -1,8 +1,9 @@
 {
-  "version": 1,
+  "version": 2,
   "defaultOrder": [
     "mytv-mpd",
     "sflex",
+    "cricfy",
     "starshare",
     "mytv-hls"
   ],
@@ -28,6 +29,16 @@
     "backupUrl": "http://sflex.fun/Sflex-Jio/ZioTvPlus.php",
     "backupUserAgent": "TiviMate/4.7.0"
   },
+  "cricfy": {
+    "enabled": true,
+    "urls": [
+      "https://jiotv.edge-nexus.workers.dev/?token=42e4f5-2d863b-3c37d8-8f3f51",
+      "https://jiotvplus.iron-shield.workers.dev/?token=42e4f5-2d963b-3c37d8-7f3f52",
+      "https://jiotvplus.byte-vault.workers.dev/?token=42e4f5-2d863b-3c38d8-7f3f51"
+    ],
+    "cfpKey": "N9xUSHvs/GJ8wR8Jewp3shBOqKoSiRlhfnN4WZkYo10=",
+    "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Mobile Safari/537.36"
+  },
   "starshare": {
     "enabled": true,
     "urls": [
@@ -35,6 +46,13 @@
     ],
     "userAgent": "TiviMate/4.7.0",
     "filter": "india"
+  },
+  "liveSports": {
+    "enabled": true,
+    "urls": [
+      "https://raw.githubusercontent.com/doctor-8trange/zyphora/main/data/sony.m3u",
+      "https://raw.githubusercontent.com/doctor-8trange/zyphx8/main/data/fancode.m3u"
+    ]
   },
   "epg": {
     "primaryUrls": [
