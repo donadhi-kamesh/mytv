@@ -1,12 +1,16 @@
 {
-  "version": 3,
+  "version": 4,
   "defaultOrder": [
-    "mytv-mpd",
+    "jiotv",
     "sflex",
+    "mytv-mpd",
     "cricfy",
     "starshare",
     "mrbotrx-vip",
     "sflex-artl",
+    "iptv-org-tel",
+    "iptv-org-tam",
+    "iptv-org-in",
     "mytv-hls"
   ],
   "mytvMpd": {
@@ -80,6 +84,33 @@
         "https://sflex.fun/Artl-Digital/playlist.php"
       ],
       "userAgent": "TiviMate/4.7.0"
+    },
+    {
+      "id": "iptv-org-tel",
+      "label": "IPTV-Org Telugu",
+      "tag": "HLS · Free",
+      "enabled": true,
+      "urls": [
+        "https://iptv-org.github.io/iptv/languages/tel.m3u"
+      ]
+    },
+    {
+      "id": "iptv-org-tam",
+      "label": "IPTV-Org Tamil",
+      "tag": "HLS · Free",
+      "enabled": true,
+      "urls": [
+        "https://iptv-org.github.io/iptv/languages/tam.m3u"
+      ]
+    },
+    {
+      "id": "iptv-org-in",
+      "label": "IPTV-Org India",
+      "tag": "HLS · Free",
+      "enabled": true,
+      "urls": [
+        "https://iptv-org.github.io/iptv/countries/in.m3u"
+      ]
     }
   ],
   "epg": {
