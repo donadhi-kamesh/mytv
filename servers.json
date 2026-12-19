@@ -1,16 +1,9 @@
 {
-  "version": 4,
+  "version": 5,
   "defaultOrder": [
     "jiotv",
     "sflex",
     "mytv-mpd",
-    "cricfy",
-    "starshare",
-    "mrbotrx-vip",
-    "sflex-artl",
-    "iptv-org-tel",
-    "iptv-org-tam",
-    "iptv-org-in",
     "mytv-hls"
   ],
   "mytvMpd": {
@@ -36,83 +29,22 @@
     "backupUserAgent": "TiviMate/4.7.0"
   },
   "cricfy": {
-    "enabled": true,
-    "urls": [
-      "https://jiotv.edge-nexus.workers.dev/?token=42e4f5-2d863b-3c37d8-8f3f51",
-      "https://jiotvplus.iron-shield.workers.dev/?token=42e4f5-2d963b-3c37d8-7f3f52",
-      "https://jiotvplus.byte-vault.workers.dev/?token=42e4f5-2d863b-3c38d8-7f3f51"
-    ],
-    "cfpKey": "N9xUSHvs/GJ8wR8Jewp3shBOqKoSiRlhfnN4WZkYo10=",
-    "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Mobile Safari/537.36"
+    "enabled": false,
+    "urls": [],
+    "cfpKey": "",
+    "userAgent": ""
   },
   "starshare": {
-    "enabled": true,
-    "urls": [
-      "https://sflex.fun/SFlex-StarShare/playlist.php"
-    ],
+    "enabled": false,
+    "urls": [],
     "userAgent": "TiviMate/4.7.0",
     "filter": "india"
   },
   "liveSports": {
-    "enabled": true,
-    "urls": [
-      "https://raw.githubusercontent.com/doctor-8trange/zyphora/main/data/sony.m3u",
-      "https://raw.githubusercontent.com/doctor-8trange/zyphx8/main/data/fancode.m3u",
-      "https://raw.githubusercontent.com/byte-capsule/FanCode-Hls-Fetcher/main/Fancode_Live.m3u",
-      "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.m3u",
-      "https://raw.githubusercontent.com/doctor-8trange/quarnex/refs/heads/main/data/zee5.m3u",
-      "https://raw.githubusercontent.com/doctor-8trange/nexphi0/refs/heads/main/data/icc.m3u"
-    ]
+    "enabled": false,
+    "urls": []
   },
-  "backupPools": [
-    {
-      "id": "mrbotrx-vip",
-      "label": "India VIP",
-      "tag": "HLS · Direct CDN",
-      "enabled": true,
-      "urls": [
-        "https://raw.githubusercontent.com/Mrbotrx/BD-OTT-PLAYLIST/main/india/India_vip.m3u",
-        "https://cdn.jsdelivr.net/gh/Mrbotrx/BD-OTT-PLAYLIST@main/india/India_vip.m3u"
-      ]
-    },
-    {
-      "id": "sflex-artl",
-      "label": "Airtel Digital",
-      "tag": "HLS · Backup",
-      "enabled": true,
-      "urls": [
-        "https://sflex.fun/Artl-Digital/playlist.php"
-      ],
-      "userAgent": "TiviMate/4.7.0"
-    },
-    {
-      "id": "iptv-org-tel",
-      "label": "IPTV-Org Telugu",
-      "tag": "HLS · Free",
-      "enabled": true,
-      "urls": [
-        "https://iptv-org.github.io/iptv/languages/tel.m3u"
-      ]
-    },
-    {
-      "id": "iptv-org-tam",
-      "label": "IPTV-Org Tamil",
-      "tag": "HLS · Free",
-      "enabled": true,
-      "urls": [
-        "https://iptv-org.github.io/iptv/languages/tam.m3u"
-      ]
-    },
-    {
-      "id": "iptv-org-in",
-      "label": "IPTV-Org India",
-      "tag": "HLS · Free",
-      "enabled": true,
-      "urls": [
-        "https://iptv-org.github.io/iptv/countries/in.m3u"
-      ]
-    }
-  ],
+  "backupPools": [],
   "epg": {
     "primaryUrls": [
       "https://raw.githubusercontent.com/donadhi-kamesh/mytv/main/epg.xml.gz",
