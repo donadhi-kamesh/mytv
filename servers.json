@@ -1,10 +1,9 @@
 {
-  "version": 5,
+  "version": 6,
   "defaultOrder": [
     "jiotv",
     "sflex",
-    "mytv-mpd",
-    "mytv-hls"
+    "mytv-mpd"
   ],
   "mytvMpd": {
     "urls": [
@@ -13,11 +12,8 @@
     ]
   },
   "mytvHls": {
-    "enabled": true,
-    "urls": [
-      "https://raw.githubusercontent.com/donadhi-kamesh/mytv/main/jiotv-webos.m3u",
-      "https://cdn.jsdelivr.net/gh/donadhi-kamesh/mytv@main/jiotv-webos.m3u"
-    ]
+    "enabled": false,
+    "urls": []
   },
   "streamflex": {
     "enabled": true,
