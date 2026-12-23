@@ -1,0 +1,42 @@
+name: Update MyTV MPD Playlist
+
+on:
+  schedule:
+    # JioTV stream tokens expire after ~6 hours; refresh frequently and commit only on change
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/build_mytv_playlist.py"
+      - "scripts/mytv_mpd_channels.json"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-mytv-playlist
+  cancel-in-progress: true
+
+jobs:
+  build-playlist:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Rebuild MyTV MPD playlist from working JioTV source
+        run: python3 scripts/build_mytv_playlist.py
+
+      - name: Commit updated playlist if changed
+        run: |
+          if [ -n "$(git status --porcelain jiotv-webos-mpd.m3u)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add jiotv-webos-mpd.m3u
+            git commit -m "Refresh MyTV MPD playlist [skip ci]"
+            git push
+          else
+            echo "jiotv-webos-mpd.m3u unchanged"
+          fi
