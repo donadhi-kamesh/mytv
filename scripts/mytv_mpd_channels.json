@@ -6,7 +6,17 @@
  {
   "extinf": "#EXTINF:-1 tvg-id=\"304102\" tvg-logo=\"https://img.media.jio.com/tvpimages/69/97/304102_1768463477407_l_medium.jpg\" tvg-language=\"Telugu\" group-title=\"Telugu\",Zee Telugu HD",
   "source": "Zee Telugu HD",
-  "upstream": "zmhd"
+  "upstream": "zmhd",
+  "fallback_static": {
+   "props": [
+    "#KODIPROP:inputstream.adaptive.manifest_type=mpd"
+   ],
+   "opts": [
+    "#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0"
+   ],
+   "http": [],
+   "url": "https://sxcce.dpdns.org/jtv/304102.m3u8"
+  }
  },
  {
   "extinf": "#EXTINF:-1 tvg-id=\"301986\" tvg-logo=\"https://img.media.jio.com/tvpimages/61/7/301986_1749652712205_l_medium.jpg\" tvg-language=\"Telugu\" group-title=\"Telugu\",Star Maa HD",
@@ -184,7 +194,17 @@
  },
  {
   "extinf": "#EXTINF:-1 tvg-id=\"300113\" tvg-logo=\"https://img.media.jio.com/imagespublic/18/31/DD5Podhigai_1574692186933_tv.jpg\" tvg-language=\"Tamil\" group-title=\"Tamil\",DD5 Podhigai",
-  "source": "DD Tamil"
+  "source": "DD Tamil",
+  "fallback_static": {
+   "props": [
+    "#KODIPROP:inputstream.adaptive.manifest_type=mpd"
+   ],
+   "opts": [
+    "#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0"
+   ],
+   "http": [],
+   "url": "https://sxcce.dpdns.org/jtv/300113.m3u8"
+  }
  },
  {
   "extinf": "#EXTINF:-1 tvg-logo=\"https://dtil.tmsimg.com/assets/GNLZZGG002Z1SVS.png?lock=720x540\" tvg-language=\"Tamil\" group-title=\"Tamil\",KTV FHD",
@@ -193,7 +213,17 @@
  {
   "extinf": "#EXTINF:-1 tvg-id=\"304103\" tvg-logo=\"https://img.media.jio.com/tvpimages/59/93/304103_1768463712650_l_medium.jpg\" tvg-language=\"Tamil\" group-title=\"Tamil\",Zee Thirai HD",
   "source": "Zee Thirai HD",
-  "upstream": "zmhd"
+  "upstream": "zmhd",
+  "fallback_static": {
+   "props": [
+    "#KODIPROP:inputstream.adaptive.manifest_type=mpd"
+   ],
+   "opts": [
+    "#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0"
+   ],
+   "http": [],
+   "url": "https://sxcce.dpdns.org/jtv/304103.m3u8"
+  }
  },
  {
   "extinf": "#EXTINF:-1 tvg-id=\"302095\" tvg-logo=\"https://img.media.jio.com/tvpimages/15/60/302095_1753203028317_l_medium.jpg\" tvg-language=\"Tamil\" group-title=\"Tamil\",Vijay Super HD",
@@ -275,7 +305,17 @@
  },
  {
   "extinf": "#EXTINF:-1 tvg-id=\"301719\" tvg-logo=\"https://img.media.jio.com/imagespublic/31/67/301719_1717061594995_l_medium.jpg\" tvg-language=\"Tamil\" group-title=\"Tamil\",Tamil Janam",
-  "source": "Tamil Janam"
+  "source": "Tamil Janam",
+  "fallback_static": {
+   "props": [
+    "#KODIPROP:inputstream.adaptive.manifest_type=mpd"
+   ],
+   "opts": [
+    "#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0"
+   ],
+   "http": [],
+   "url": "https://sxcce.dpdns.org/jtv/301719.m3u8"
+  }
  },
  {
   "extinf": "#EXTINF:-1 tvg-id=\"300181\" tvg-logo=\"https://img.media.jio.com/imagespublic/44/47/KalaignarSeithigal_1574668080456_tv.jpg\" tvg-language=\"Tamil\" group-title=\"Tamil\",Kalaignar Seithigal",

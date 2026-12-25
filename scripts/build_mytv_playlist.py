@@ -24,6 +24,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.parse
 import urllib.request
 
@@ -171,8 +172,36 @@ def parse_existing_blocks(text):
     return blocks
 
 
-def render_static(item):
-    static = item.get("static") or {}
+def is_token_fresh(url, min_ttl_seconds=60):
+    """Return False when a URL carries an __hdnea__ exp timestamp already expired/near-expiry."""
+    match = re.search(r"exp=(\d+)", url or "")
+    if not match:
+        return True
+    return int(match.group(1)) > (int(time.time()) + min_ttl_seconds)
+
+
+def is_url_live(url, opts, http_headers, timeout=6):
+    """Lightweight GET check for channels with a configured fallback_static."""
+    headers = {"User-Agent": "plaYtv/7.1.4 (Linux;Android 10) 1.0"}
+    for opt in opts or []:
+        if opt.startswith("#EXTVLCOPT:http-user-agent="):
+            headers["User-Agent"] = opt.split("=", 1)[1].strip()
+    for line in http_headers or []:
+        if line.startswith("#EXTHTTP:"):
+            try:
+                headers.update(json.loads(line.split(":", 1)[1].strip()))
+            except Exception:
+                pass
+    try:
+        req = urllib.request.Request(url, headers=headers)
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            return resp.status == 200
+    except Exception:
+        return False
+
+
+def render_static(item, override_static=None):
+    static = override_static if override_static is not None else (item.get("static") or {})
     url = (static.get("url") or "").strip()
     if not url:
         raise RuntimeError("Static entry missing URL: " + item.get("extinf", ""))
@@ -207,7 +236,13 @@ def build_playlist(template, upstream_entries, previous_text):
                 entries = upstream_entries.get(upstream_name, {})
                 source_name = normalize_name(source)
                 entry = pick_mpd_entry(entries.get(source_name))
-                if entry:
+                fallback_static = item.get("fallback_static")
+                entry_usable = bool(entry and is_token_fresh(entry.get("url", "")))
+                if entry_usable and fallback_static:
+                    entry_usable = is_url_live(
+                        entry["url"], entry.get("opts", []), entry.get("http", [])
+                    )
+                if entry_usable:
                     props = list(entry.get("props", []))
                     opts = list(entry.get("opts", []))
                     http_headers = list(entry.get("http", []))
@@ -224,6 +259,27 @@ def build_playlist(template, upstream_entries, previous_text):
                     lines.extend(opts)
                     lines.extend(http_headers)
                     lines.append(entry["url"])
+                elif fallback_static:
+                    lines = render_static(item, fallback_static)
+                    fallback_used.append(display + " (live relay)")
+                elif entry:
+                    props = list(entry.get("props", []))
+                    opts = list(entry.get("opts", []))
+                    http_headers = list(entry.get("http", []))
+                    if not any("license_type=" in prop for prop in props):
+                        props.insert(0, "#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha")
+                    if not opts:
+                        opts.append("#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0")
+                    if not http_headers:
+                        raise RuntimeError(f"Missing request headers for {source_name}")
+                    if not any("license_key=" in prop for prop in props):
+                        raise RuntimeError(f"Missing ClearKey license for {source_name}")
+                    lines = [item["extinf"], "#KODIPROP:inputstream.adaptive.manifest_type=mpd"]
+                    lines.extend(props)
+                    lines.extend(opts)
+                    lines.extend(http_headers)
+                    lines.append(entry["url"])
+                    fallback_used.append(display + " (expired upstream)")
                 else:
                     missing.append((display, source))
 
